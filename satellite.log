@@ -1,0 +1,1720 @@
+═══════════════════════════════════════════════════════════════
+SATELLITE OCS - REAL-TIME SCHEDULING ENGINE STARTED
+Strategy: Rate Monotonic (RM) with Thermal Preemption
+═══════════════════════════════════════════════════════════════
+
+[0.005s] TASK_EXECUTION: ThermalSensor | drift=1662 µs, latency=1690 µs, deadline_miss=false
+[0.009s] TASK_EXECUTION: RadiationSensor | drift=6683 µs, latency=636 µs, deadline_miss=false
+[0.047s] TASK_EXECUTION: PayloadSensor | drift=44302 µs, latency=713 µs, deadline_miss=false
+[0.053s] PREEMPTION: Thermal task preempts lower priority
+[0.053s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 43264 µs > 1ms threshold
+[0.055s] TASK_EXECUTION: ThermalSensor | drift=1038 µs, latency=580 µs, deadline_miss=false
+[0.103s] PREEMPTION: Thermal task preempts lower priority
+[0.105s] TASK_EXECUTION: ThermalSensor | drift=203 µs, latency=586 µs, deadline_miss=false
+[0.109s] TASK_EXECUTION: RadiationSensor | drift=171 µs, latency=631 µs, deadline_miss=false
+[0.153s] PREEMPTION: Thermal task preempts lower priority
+[0.155s] TASK_EXECUTION: ThermalSensor | drift=295 µs, latency=569 µs, deadline_miss=false
+[0.203s] PREEMPTION: Thermal task preempts lower priority
+[0.206s] TASK_EXECUTION: ThermalSensor | drift=260 µs, latency=642 µs, deadline_miss=false
+[0.210s] TASK_EXECUTION: RadiationSensor | drift=108 µs, latency=1101 µs, deadline_miss=false
+[0.247s] TASK_EXECUTION: PayloadSensor | drift=430 µs, latency=656 µs, deadline_miss=false
+[0.254s] PREEMPTION: Thermal task preempts lower priority
+[0.256s] TASK_EXECUTION: ThermalSensor | drift=446 µs, latency=716 µs, deadline_miss=false
+[0.306s] TASK_EXECUTION: ThermalSensor | drift=463 µs, latency=552 µs, deadline_miss=false
+[0.309s] TASK_EXECUTION: RadiationSensor | drift=96 µs, latency=550 µs, deadline_miss=false
+[0.355s] PREEMPTION: Thermal task preempts lower priority
+[0.357s] TASK_EXECUTION: ThermalSensor | drift=502 µs, latency=587 µs, deadline_miss=false
+[0.405s] PREEMPTION: Thermal task preempts lower priority
+[0.407s] TASK_EXECUTION: ThermalSensor | drift=202 µs, latency=561 µs, deadline_miss=false
+[0.410s] TASK_EXECUTION: RadiationSensor | drift=913 µs, latency=562 µs, deadline_miss=false
+[0.448s] TASK_EXECUTION: PayloadSensor | drift=152 µs, latency=608 µs, deadline_miss=false
+[0.455s] PREEMPTION: Thermal task preempts lower priority
+[0.457s] TASK_EXECUTION: ThermalSensor | drift=296 µs, latency=546 µs, deadline_miss=false
+[0.505s] PREEMPTION: Thermal task preempts lower priority
+[0.508s] TASK_EXECUTION: ThermalSensor | drift=435 µs, latency=582 µs, deadline_miss=false
+[0.510s] TASK_EXECUTION: RadiationSensor | drift=758 µs, latency=558 µs, deadline_miss=false
+[0.556s] PREEMPTION: Thermal task preempts lower priority
+[0.558s] TASK_EXECUTION: ThermalSensor | drift=190 µs, latency=647 µs, deadline_miss=false
+[0.609s] TASK_EXECUTION: ThermalSensor | drift=386 µs, latency=627 µs, deadline_miss=false
+[0.611s] TASK_EXECUTION: RadiationSensor | drift=1099 µs, latency=880 µs, deadline_miss=false
+[0.648s] TASK_EXECUTION: PayloadSensor | drift=527 µs, latency=548 µs, deadline_miss=false
+[0.656s] PREEMPTION: Thermal task preempts lower priority
+[0.659s] TASK_EXECUTION: ThermalSensor | drift=500 µs, latency=678 µs, deadline_miss=false
+[0.706s] PREEMPTION: Thermal task preempts lower priority
+[0.709s] TASK_EXECUTION: ThermalSensor | drift=69 µs, latency=554 µs, deadline_miss=false
+[0.712s] TASK_EXECUTION: RadiationSensor | drift=232 µs, latency=680 µs, deadline_miss=false
+[0.757s] PREEMPTION: Thermal task preempts lower priority
+[0.759s] TASK_EXECUTION: ThermalSensor | drift=578 µs, latency=567 µs, deadline_miss=false
+[0.807s] PREEMPTION: Thermal task preempts lower priority
+[0.810s] TASK_EXECUTION: ThermalSensor | drift=506 µs, latency=552 µs, deadline_miss=false
+[0.812s] TASK_EXECUTION: RadiationSensor | drift=714 µs, latency=433 µs, deadline_miss=false
+[0.848s] TASK_EXECUTION: PayloadSensor | drift=483 µs, latency=534 µs, deadline_miss=false
+[0.858s] PREEMPTION: Thermal task preempts lower priority
+[0.860s] TASK_EXECUTION: ThermalSensor | drift=195 µs, latency=569 µs, deadline_miss=false
+[0.910s] TASK_EXECUTION: ThermalSensor | drift=506 µs, latency=540 µs, deadline_miss=false
+[0.913s] TASK_EXECUTION: RadiationSensor | drift=132 µs, latency=572 µs, deadline_miss=false
+[0.958s] PREEMPTION: Thermal task preempts lower priority
+[0.960s] TASK_EXECUTION: ThermalSensor | drift=418 µs, latency=569 µs, deadline_miss=false
+[1.009s] PREEMPTION: Thermal task preempts lower priority
+[1.011s] TASK_EXECUTION: ThermalSensor | drift=273 µs, latency=553 µs, deadline_miss=false
+[1.014s] TASK_EXECUTION: RadiationSensor | drift=928 µs, latency=555 µs, deadline_miss=false
+[1.049s] TASK_EXECUTION: PayloadSensor | drift=526 µs, latency=546 µs, deadline_miss=false
+[1.059s] PREEMPTION: Thermal task preempts lower priority
+[1.061s] TASK_EXECUTION: ThermalSensor | drift=689 µs, latency=562 µs, deadline_miss=false
+[1.110s] PREEMPTION: Thermal task preempts lower priority
+[1.112s] TASK_EXECUTION: ThermalSensor | drift=406 µs, latency=489 µs, deadline_miss=false
+[1.116s] TASK_EXECUTION: RadiationSensor | drift=1340 µs, latency=1970 µs, deadline_miss=false
+[1.160s] PREEMPTION: Thermal task preempts lower priority
+[1.160s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1050 µs > 1ms threshold
+[1.162s] TASK_EXECUTION: ThermalSensor | drift=290 µs, latency=566 µs, deadline_miss=false
+[1.213s] TASK_EXECUTION: ThermalSensor | drift=423 µs, latency=555 µs, deadline_miss=false
+[1.215s] TASK_EXECUTION: RadiationSensor | drift=371 µs, latency=535 µs, deadline_miss=false
+[1.249s] TASK_EXECUTION: PayloadSensor | drift=228 µs, latency=559 µs, deadline_miss=false
+[1.261s] PREEMPTION: Thermal task preempts lower priority
+[1.263s] TASK_EXECUTION: ThermalSensor | drift=290 µs, latency=587 µs, deadline_miss=false
+[1.311s] PREEMPTION: Thermal task preempts lower priority
+[1.313s] TASK_EXECUTION: ThermalSensor | drift=287 µs, latency=554 µs, deadline_miss=false
+[1.316s] TASK_EXECUTION: RadiationSensor | drift=569 µs, latency=564 µs, deadline_miss=false
+[1.361s] PREEMPTION: Thermal task preempts lower priority
+[1.363s] TASK_EXECUTION: ThermalSensor | drift=93 µs, latency=595 µs, deadline_miss=false
+[1.411s] PREEMPTION: Thermal task preempts lower priority
+[1.413s] TASK_EXECUTION: ThermalSensor | drift=528 µs, latency=563 µs, deadline_miss=false
+[1.416s] TASK_EXECUTION: RadiationSensor | drift=686 µs, latency=558 µs, deadline_miss=false
+[1.449s] TASK_EXECUTION: PayloadSensor | drift=178 µs, latency=592 µs, deadline_miss=false
+[1.462s] PREEMPTION: Thermal task preempts lower priority
+[1.464s] TASK_EXECUTION: ThermalSensor | drift=525 µs, latency=579 µs, deadline_miss=false
+[1.514s] TASK_EXECUTION: ThermalSensor | drift=428 µs, latency=529 µs, deadline_miss=false
+[1.518s] TASK_EXECUTION: RadiationSensor | drift=566 µs, latency=1114 µs, deadline_miss=false
+[1.563s] PREEMPTION: Thermal task preempts lower priority
+[1.565s] TASK_EXECUTION: ThermalSensor | drift=650 µs, latency=554 µs, deadline_miss=false
+[1.613s] PREEMPTION: Thermal task preempts lower priority
+[1.615s] TASK_EXECUTION: ThermalSensor | drift=435 µs, latency=596 µs, deadline_miss=false
+[1.618s] TASK_EXECUTION: RadiationSensor | drift=1197 µs, latency=574 µs, deadline_miss=false
+[1.649s] TASK_EXECUTION: PayloadSensor | drift=428 µs, latency=565 µs, deadline_miss=false
+[1.664s] PREEMPTION: Thermal task preempts lower priority
+[1.666s] TASK_EXECUTION: ThermalSensor | drift=544 µs, latency=548 µs, deadline_miss=false
+[1.714s] PREEMPTION: Thermal task preempts lower priority
+[1.716s] TASK_EXECUTION: ThermalSensor | drift=420 µs, latency=584 µs, deadline_miss=false
+[1.719s] TASK_EXECUTION: RadiationSensor | drift=531 µs, latency=541 µs, deadline_miss=false
+[1.764s] PREEMPTION: Thermal task preempts lower priority
+[1.766s] TASK_EXECUTION: ThermalSensor | drift=456 µs, latency=548 µs, deadline_miss=false
+[1.817s] TASK_EXECUTION: ThermalSensor | drift=418 µs, latency=589 µs, deadline_miss=false
+[1.819s] TASK_EXECUTION: RadiationSensor | drift=630 µs, latency=559 µs, deadline_miss=false
+[1.850s] TASK_EXECUTION: PayloadSensor | drift=313 µs, latency=576 µs, deadline_miss=false
+[1.864s] PREEMPTION: Thermal task preempts lower priority
+[1.867s] TASK_EXECUTION: ThermalSensor | drift=74 µs, latency=572 µs, deadline_miss=false
+[1.920s] PREEMPTION: Thermal task preempts lower priority
+[1.920s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 5117 µs > 1ms threshold
+[1.924s] TASK_EXECUTION: ThermalSensor | drift=5191 µs, latency=3123 µs, deadline_miss=false
+[1.929s] TASK_EXECUTION: RadiationSensor | drift=7945 µs, latency=1826 µs, deadline_miss=false
+[1.970s] PREEMPTION: Thermal task preempts lower priority
+[1.970s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 7079 µs > 1ms threshold
+[1.972s] TASK_EXECUTION: ThermalSensor | drift=866 µs, latency=558 µs, deadline_miss=false
+[2.021s] PREEMPTION: Thermal task preempts lower priority
+[2.023s] TASK_EXECUTION: ThermalSensor | drift=375 µs, latency=566 µs, deadline_miss=false
+[2.028s] TASK_EXECUTION: RadiationSensor | drift=472 µs, latency=543 µs, deadline_miss=false
+[2.051s] TASK_EXECUTION: PayloadSensor | drift=19 µs, latency=632 µs, deadline_miss=false
+[2.071s] PREEMPTION: Thermal task preempts lower priority
+[2.074s] TASK_EXECUTION: ThermalSensor | drift=140 µs, latency=1157 µs, deadline_miss=false
+[2.123s] TASK_EXECUTION: ThermalSensor | drift=14 µs, latency=578 µs, deadline_miss=false
+[2.128s] TASK_EXECUTION: RadiationSensor | drift=497 µs, latency=552 µs, deadline_miss=false
+[2.171s] PREEMPTION: Thermal task preempts lower priority
+[2.173s] TASK_EXECUTION: ThermalSensor | drift=422 µs, latency=552 µs, deadline_miss=false
+[2.222s] PREEMPTION: Thermal task preempts lower priority
+[2.224s] TASK_EXECUTION: ThermalSensor | drift=382 µs, latency=585 µs, deadline_miss=false
+[2.229s] TASK_EXECUTION: RadiationSensor | drift=393 µs, latency=537 µs, deadline_miss=false
+[2.251s] TASK_EXECUTION: PayloadSensor | drift=25 µs, latency=1094 µs, deadline_miss=false
+[2.272s] PREEMPTION: Thermal task preempts lower priority
+[2.274s] TASK_EXECUTION: ThermalSensor | drift=188 µs, latency=577 µs, deadline_miss=false
+[2.322s] PREEMPTION: Thermal task preempts lower priority
+[2.325s] TASK_EXECUTION: ThermalSensor | drift=234 µs, latency=1039 µs, deadline_miss=false
+[2.329s] TASK_EXECUTION: RadiationSensor | drift=470 µs, latency=552 µs, deadline_miss=false
+[2.372s] PREEMPTION: Thermal task preempts lower priority
+[2.374s] TASK_EXECUTION: ThermalSensor | drift=414 µs, latency=531 µs, deadline_miss=false
+[2.426s] TASK_EXECUTION: ThermalSensor | drift=466 µs, latency=529 µs, deadline_miss=false
+[2.429s] TASK_EXECUTION: RadiationSensor | drift=304 µs, latency=553 µs, deadline_miss=false
+[2.450s] TASK_EXECUTION: PayloadSensor | drift=21 µs, latency=558 µs, deadline_miss=false
+[2.473s] PREEMPTION: Thermal task preempts lower priority
+[2.475s] TASK_EXECUTION: ThermalSensor | drift=423 µs, latency=545 µs, deadline_miss=false
+[2.524s] PREEMPTION: Thermal task preempts lower priority
+[2.528s] TASK_EXECUTION: ThermalSensor | drift=1320 µs, latency=575 µs, deadline_miss=false
+[2.530s] TASK_EXECUTION: RadiationSensor | drift=812 µs, latency=567 µs, deadline_miss=false
+[2.575s] PREEMPTION: Thermal task preempts lower priority
+[2.577s] TASK_EXECUTION: ThermalSensor | drift=273 µs, latency=586 µs, deadline_miss=false
+[2.625s] PREEMPTION: Thermal task preempts lower priority
+[2.627s] TASK_EXECUTION: ThermalSensor | drift=245 µs, latency=587 µs, deadline_miss=false
+[2.630s] TASK_EXECUTION: RadiationSensor | drift=80 µs, latency=545 µs, deadline_miss=false
+[2.650s] TASK_EXECUTION: PayloadSensor | drift=12 µs, latency=553 µs, deadline_miss=false
+[2.675s] PREEMPTION: Thermal task preempts lower priority
+[2.678s] TASK_EXECUTION: ThermalSensor | drift=483 µs, latency=1562 µs, deadline_miss=false
+[2.728s] TASK_EXECUTION: ThermalSensor | drift=111 µs, latency=672 µs, deadline_miss=false
+[2.730s] TASK_EXECUTION: RadiationSensor | drift=72 µs, latency=538 µs, deadline_miss=false
+[2.776s] PREEMPTION: Thermal task preempts lower priority
+[2.778s] TASK_EXECUTION: ThermalSensor | drift=444 µs, latency=579 µs, deadline_miss=false
+[2.826s] PREEMPTION: Thermal task preempts lower priority
+[2.828s] TASK_EXECUTION: ThermalSensor | drift=234 µs, latency=542 µs, deadline_miss=false
+[2.831s] TASK_EXECUTION: RadiationSensor | drift=437 µs, latency=556 µs, deadline_miss=false
+[2.851s] TASK_EXECUTION: PayloadSensor | drift=1594 µs, latency=543 µs, deadline_miss=false
+[2.876s] PREEMPTION: Thermal task preempts lower priority
+[2.876s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1032 µs > 1ms threshold
+[2.883s] TASK_EXECUTION: ThermalSensor | drift=562 µs, latency=3513 µs, deadline_miss=false
+[2.929s] PREEMPTION: Thermal task preempts lower priority
+[2.929s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2102 µs > 1ms threshold
+[2.931s] TASK_EXECUTION: ThermalSensor | drift=2664 µs, latency=534 µs, deadline_miss=false
+[2.934s] TASK_EXECUTION: RadiationSensor | drift=3195 µs, latency=552 µs, deadline_miss=false
+[2.979s] PREEMPTION: Thermal task preempts lower priority
+[2.979s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 3054 µs > 1ms threshold
+[2.981s] TASK_EXECUTION: ThermalSensor | drift=141 µs, latency=552 µs, deadline_miss=false
+[3.032s] TASK_EXECUTION: ThermalSensor | drift=715 µs, latency=564 µs, deadline_miss=false
+[3.035s] TASK_EXECUTION: RadiationSensor | drift=1360 µs, latency=547 µs, deadline_miss=false
+[3.055s] TASK_EXECUTION: PayloadSensor | drift=427 µs, latency=569 µs, deadline_miss=false
+[3.080s] PREEMPTION: Thermal task preempts lower priority
+[3.082s] TASK_EXECUTION: ThermalSensor | drift=909 µs, latency=532 µs, deadline_miss=false
+[3.130s] PREEMPTION: Thermal task preempts lower priority
+[3.132s] TASK_EXECUTION: ThermalSensor | drift=276 µs, latency=523 µs, deadline_miss=false
+[3.136s] TASK_EXECUTION: RadiationSensor | drift=392 µs, latency=522 µs, deadline_miss=false
+[3.180s] PREEMPTION: Thermal task preempts lower priority
+[3.183s] TASK_EXECUTION: ThermalSensor | drift=167 µs, latency=553 µs, deadline_miss=false
+[3.231s] PREEMPTION: Thermal task preempts lower priority
+[3.233s] TASK_EXECUTION: ThermalSensor | drift=282 µs, latency=567 µs, deadline_miss=false
+[3.236s] TASK_EXECUTION: RadiationSensor | drift=292 µs, latency=549 µs, deadline_miss=false
+[3.252s] TASK_EXECUTION: PayloadSensor | drift=219 µs, latency=604 µs, deadline_miss=false
+[3.281s] PREEMPTION: Thermal task preempts lower priority
+[3.283s] TASK_EXECUTION: ThermalSensor | drift=58 µs, latency=544 µs, deadline_miss=false
+[3.333s] TASK_EXECUTION: ThermalSensor | drift=191 µs, latency=781 µs, deadline_miss=false
+[3.336s] TASK_EXECUTION: RadiationSensor | drift=354 µs, latency=514 µs, deadline_miss=false
+[3.381s] PREEMPTION: Thermal task preempts lower priority
+[3.383s] TASK_EXECUTION: ThermalSensor | drift=108 µs, latency=546 µs, deadline_miss=false
+[3.431s] PREEMPTION: Thermal task preempts lower priority
+[3.433s] TASK_EXECUTION: ThermalSensor | drift=400 µs, latency=553 µs, deadline_miss=false
+[3.437s] TASK_EXECUTION: RadiationSensor | drift=367 µs, latency=535 µs, deadline_miss=false
+[3.453s] TASK_EXECUTION: PayloadSensor | drift=347 µs, latency=593 µs, deadline_miss=false
+[3.482s] PREEMPTION: Thermal task preempts lower priority
+[3.484s] TASK_EXECUTION: ThermalSensor | drift=480 µs, latency=529 µs, deadline_miss=false
+[3.532s] PREEMPTION: Thermal task preempts lower priority
+[3.534s] TASK_EXECUTION: ThermalSensor | drift=500 µs, latency=994 µs, deadline_miss=false
+[3.537s] TASK_EXECUTION: RadiationSensor | drift=550 µs, latency=528 µs, deadline_miss=false
+[3.582s] PREEMPTION: Thermal task preempts lower priority
+[3.584s] TASK_EXECUTION: ThermalSensor | drift=119 µs, latency=545 µs, deadline_miss=false
+[3.635s] TASK_EXECUTION: ThermalSensor | drift=471 µs, latency=541 µs, deadline_miss=false
+[3.638s] TASK_EXECUTION: RadiationSensor | drift=457 µs, latency=547 µs, deadline_miss=false
+[3.653s] TASK_EXECUTION: PayloadSensor | drift=253 µs, latency=628 µs, deadline_miss=false
+[3.683s] PREEMPTION: Thermal task preempts lower priority
+[3.685s] TASK_EXECUTION: ThermalSensor | drift=380 µs, latency=533 µs, deadline_miss=false
+[3.733s] PREEMPTION: Thermal task preempts lower priority
+[3.738s] TASK_EXECUTION: ThermalSensor | drift=226 µs, latency=556 µs, deadline_miss=false
+[3.743s] TASK_EXECUTION: RadiationSensor | drift=3271 µs, latency=543 µs, deadline_miss=false
+[3.783s] PREEMPTION: Thermal task preempts lower priority
+[3.783s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 3033 µs > 1ms threshold
+[3.785s] TASK_EXECUTION: ThermalSensor | drift=238 µs, latency=538 µs, deadline_miss=false
+[3.834s] PREEMPTION: Thermal task preempts lower priority
+[3.836s] TASK_EXECUTION: ThermalSensor | drift=520 µs, latency=562 µs, deadline_miss=false
+[3.841s] TASK_EXECUTION: RadiationSensor | drift=444 µs, latency=521 µs, deadline_miss=false
+[3.854s] TASK_EXECUTION: PayloadSensor | drift=204 µs, latency=1832 µs, deadline_miss=false
+[3.885s] PREEMPTION: Thermal task preempts lower priority
+[3.887s] TASK_EXECUTION: ThermalSensor | drift=1098 µs, latency=537 µs, deadline_miss=false
+[3.937s] TASK_EXECUTION: ThermalSensor | drift=195 µs, latency=512 µs, deadline_miss=false
+[3.942s] TASK_EXECUTION: RadiationSensor | drift=186 µs, latency=564 µs, deadline_miss=false
+[3.985s] PREEMPTION: Thermal task preempts lower priority
+[3.987s] TASK_EXECUTION: ThermalSensor | drift=41 µs, latency=566 µs, deadline_miss=false
+[4.035s] PREEMPTION: Thermal task preempts lower priority
+[4.037s] TASK_EXECUTION: ThermalSensor | drift=214 µs, latency=275 µs, deadline_miss=false
+[4.042s] TASK_EXECUTION: RadiationSensor | drift=26 µs, latency=524 µs, deadline_miss=false
+[4.053s] TASK_EXECUTION: PayloadSensor | drift=421 µs, latency=656 µs, deadline_miss=false
+[4.085s] PREEMPTION: Thermal task preempts lower priority
+[4.087s] TASK_EXECUTION: ThermalSensor | drift=140 µs, latency=550 µs, deadline_miss=false
+[4.136s] PREEMPTION: Thermal task preempts lower priority
+[4.138s] TASK_EXECUTION: ThermalSensor | drift=512 µs, latency=525 µs, deadline_miss=false
+[4.142s] TASK_EXECUTION: RadiationSensor | drift=453 µs, latency=572 µs, deadline_miss=false
+[4.186s] PREEMPTION: Thermal task preempts lower priority
+[4.188s] TASK_EXECUTION: ThermalSensor | drift=458 µs, latency=563 µs, deadline_miss=false
+[4.243s] TASK_EXECUTION: ThermalSensor | drift=138 µs, latency=1744 µs, deadline_miss=false
+[4.246s] TASK_EXECUTION: RadiationSensor | drift=3560 µs, latency=512 µs, deadline_miss=false
+[4.255s] TASK_EXECUTION: PayloadSensor | drift=505 µs, latency=570 µs, deadline_miss=false
+[4.287s] PREEMPTION: Thermal task preempts lower priority
+[4.289s] TASK_EXECUTION: ThermalSensor | drift=314 µs, latency=591 µs, deadline_miss=false
+[4.337s] PREEMPTION: Thermal task preempts lower priority
+[4.339s] TASK_EXECUTION: ThermalSensor | drift=334 µs, latency=585 µs, deadline_miss=false
+[4.346s] TASK_EXECUTION: RadiationSensor | drift=478 µs, latency=588 µs, deadline_miss=false
+[4.387s] PREEMPTION: Thermal task preempts lower priority
+[4.389s] TASK_EXECUTION: ThermalSensor | drift=373 µs, latency=583 µs, deadline_miss=false
+[4.438s] PREEMPTION: Thermal task preempts lower priority
+[4.439s] TASK_EXECUTION: ThermalSensor | drift=426 µs, latency=636 µs, deadline_miss=false
+[4.447s] TASK_EXECUTION: RadiationSensor | drift=409 µs, latency=552 µs, deadline_miss=false
+[4.456s] TASK_EXECUTION: PayloadSensor | drift=98 µs, latency=2097 µs, deadline_miss=false
+[4.488s] PREEMPTION: Thermal task preempts lower priority
+[4.490s] TASK_EXECUTION: ThermalSensor | drift=525 µs, latency=587 µs, deadline_miss=false
+[4.541s] TASK_EXECUTION: ThermalSensor | drift=195 µs, latency=868 µs, deadline_miss=false
+[4.547s] TASK_EXECUTION: RadiationSensor | drift=59 µs, latency=563 µs, deadline_miss=false
+[4.588s] PREEMPTION: Thermal task preempts lower priority
+[4.591s] TASK_EXECUTION: ThermalSensor | drift=284 µs, latency=647 µs, deadline_miss=false
+[4.588s] DEGRADED_MODE: ENABLED
+[4.639s] PREEMPTION: Thermal task preempts lower priority
+[4.640s] TASK_EXECUTION: ThermalSensor | drift=229 µs, latency=564 µs, deadline_miss=false
+[4.639s] DEGRADED_MODE: ENABLED
+[4.647s] TASK_EXECUTION: RadiationSensor | drift=110 µs, latency=564 µs, deadline_miss=false
+[4.645s] DEGRADED_MODE: ENABLED
+[4.654s] TASK_EXECUTION: PayloadSensor | drift=280 µs, latency=835 µs, deadline_miss=false
+[4.652s] DEGRADED_MODE: ENABLED
+[4.689s] PREEMPTION: Thermal task preempts lower priority
+[4.691s] TASK_EXECUTION: ThermalSensor | drift=648 µs, latency=506 µs, deadline_miss=false
+[4.689s] DEGRADED_MODE: ENABLED
+[4.740s] PREEMPTION: Thermal task preempts lower priority
+[4.742s] TASK_EXECUTION: ThermalSensor | drift=556 µs, latency=374 µs, deadline_miss=false
+[4.740s] DEGRADED_MODE: ENABLED
+[4.747s] TASK_EXECUTION: RadiationSensor | drift=280 µs, latency=564 µs, deadline_miss=false
+[4.745s] DEGRADED_MODE: ENABLED
+[4.790s] PREEMPTION: Thermal task preempts lower priority
+[4.792s] TASK_EXECUTION: ThermalSensor | drift=241 µs, latency=533 µs, deadline_miss=false
+[4.790s] DEGRADED_MODE: ENABLED
+[4.842s] TASK_EXECUTION: ThermalSensor | drift=117 µs, latency=564 µs, deadline_miss=false
+[4.840s] DEGRADED_MODE: ENABLED
+[4.848s] TASK_EXECUTION: RadiationSensor | drift=54 µs, latency=1052 µs, deadline_miss=false
+[4.845s] DEGRADED_MODE: ENABLED
+[4.855s] TASK_EXECUTION: PayloadSensor | drift=244 µs, latency=565 µs, deadline_miss=false
+[4.852s] DEGRADED_MODE: ENABLED
+[4.891s] PREEMPTION: Thermal task preempts lower priority
+[4.893s] TASK_EXECUTION: ThermalSensor | drift=598 µs, latency=541 µs, deadline_miss=false
+[4.891s] DEGRADED_MODE: ENABLED
+[4.941s] PREEMPTION: Thermal task preempts lower priority
+[4.943s] TASK_EXECUTION: ThermalSensor | drift=141 µs, latency=559 µs, deadline_miss=false
+[4.941s] DEGRADED_MODE: ENABLED
+[4.947s] TASK_EXECUTION: RadiationSensor | drift=38 µs, latency=561 µs, deadline_miss=false
+[4.945s] DEGRADED_MODE: ENABLED
+[4.991s] PREEMPTION: Thermal task preempts lower priority
+[4.993s] TASK_EXECUTION: ThermalSensor | drift=462 µs, latency=512 µs, deadline_miss=false
+[4.991s] DEGRADED_MODE: ENABLED
+[5.000s] DOWNLINK: VISIBILITY_WINDOW_OPENED
+[5.000s] DOWNLINK: PACKET_PREPARED: 175 samples, 1750 bytes
+[5.000s] DOWNLINK: PACKET_TRANSMITTED: latency=0 µs
+[5.041s] PREEMPTION: Thermal task preempts lower priority
+[5.044s] TASK_EXECUTION: ThermalSensor | drift=149 µs, latency=696 µs, deadline_miss=false
+[5.047s] TASK_EXECUTION: RadiationSensor | drift=295 µs, latency=578 µs, deadline_miss=false
+[5.054s] TASK_EXECUTION: PayloadSensor | drift=88 µs, latency=563 µs, deadline_miss=false
+[5.092s] PREEMPTION: Thermal task preempts lower priority
+[5.094s] TASK_EXECUTION: ThermalSensor | drift=714 µs, latency=614 µs, deadline_miss=false
+[5.144s] TASK_EXECUTION: ThermalSensor | drift=527 µs, latency=566 µs, deadline_miss=false
+[5.148s] TASK_EXECUTION: RadiationSensor | drift=396 µs, latency=586 µs, deadline_miss=false
+[5.193s] PREEMPTION: Thermal task preempts lower priority
+[5.195s] TASK_EXECUTION: ThermalSensor | drift=343 µs, latency=543 µs, deadline_miss=false
+[5.243s] PREEMPTION: Thermal task preempts lower priority
+[5.245s] TASK_EXECUTION: ThermalSensor | drift=171 µs, latency=622 µs, deadline_miss=false
+[5.248s] TASK_EXECUTION: RadiationSensor | drift=49 µs, latency=541 µs, deadline_miss=false
+[5.255s] TASK_EXECUTION: PayloadSensor | drift=333 µs, latency=535 µs, deadline_miss=false
+[5.293s] PREEMPTION: Thermal task preempts lower priority
+[5.295s] TASK_EXECUTION: ThermalSensor | drift=101 µs, latency=535 µs, deadline_miss=false
+[5.343s] PREEMPTION: Thermal task preempts lower priority
+[5.345s] TASK_EXECUTION: ThermalSensor | drift=461 µs, latency=563 µs, deadline_miss=false
+[5.348s] TASK_EXECUTION: RadiationSensor | drift=253 µs, latency=567 µs, deadline_miss=false
+[5.395s] PREEMPTION: Thermal task preempts lower priority
+[5.395s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1373 µs > 1ms threshold
+[5.397s] TASK_EXECUTION: ThermalSensor | drift=1626 µs, latency=580 µs, deadline_miss=false
+[5.445s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1488 µs > 1ms threshold
+[5.446s] TASK_EXECUTION: ThermalSensor | drift=138 µs, latency=563 µs, deadline_miss=false
+[5.449s] TASK_EXECUTION: RadiationSensor | drift=1132 µs, latency=548 µs, deadline_miss=false
+[5.458s] TASK_EXECUTION: PayloadSensor | drift=297 µs, latency=730 µs, deadline_miss=false
+[5.495s] PREEMPTION: Thermal task preempts lower priority
+[5.497s] TASK_EXECUTION: ThermalSensor | drift=356 µs, latency=564 µs, deadline_miss=false
+[5.545s] PREEMPTION: Thermal task preempts lower priority
+[5.547s] TASK_EXECUTION: ThermalSensor | drift=338 µs, latency=969 µs, deadline_miss=false
+[5.550s] TASK_EXECUTION: RadiationSensor | drift=775 µs, latency=562 µs, deadline_miss=false
+[5.596s] PREEMPTION: Thermal task preempts lower priority
+[5.597s] TASK_EXECUTION: ThermalSensor | drift=364 µs, latency=535 µs, deadline_miss=false
+[5.646s] PREEMPTION: Thermal task preempts lower priority
+[5.648s] TASK_EXECUTION: ThermalSensor | drift=424 µs, latency=588 µs, deadline_miss=false
+[5.652s] TASK_EXECUTION: RadiationSensor | drift=1084 µs, latency=633 µs, deadline_miss=false
+[5.659s] TASK_EXECUTION: PayloadSensor | drift=532 µs, latency=2476 µs, deadline_miss=false
+[5.696s] PREEMPTION: Thermal task preempts lower priority
+[5.699s] TASK_EXECUTION: ThermalSensor | drift=407 µs, latency=638 µs, deadline_miss=false
+[5.749s] TASK_EXECUTION: ThermalSensor | drift=176 µs, latency=562 µs, deadline_miss=false
+[5.752s] TASK_EXECUTION: RadiationSensor | drift=1099 µs, latency=542 µs, deadline_miss=false
+[5.798s] PREEMPTION: Thermal task preempts lower priority
+[5.800s] TASK_EXECUTION: ThermalSensor | drift=1399 µs, latency=529 µs, deadline_miss=false
+[5.848s] PREEMPTION: Thermal task preempts lower priority
+[5.848s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1276 µs > 1ms threshold
+[5.850s] TASK_EXECUTION: ThermalSensor | drift=123 µs, latency=546 µs, deadline_miss=false
+[5.852s] TASK_EXECUTION: RadiationSensor | drift=256 µs, latency=557 µs, deadline_miss=false
+[5.856s] TASK_EXECUTION: PayloadSensor | drift=24 µs, latency=538 µs, deadline_miss=false
+[5.898s] PREEMPTION: Thermal task preempts lower priority
+[5.900s] TASK_EXECUTION: ThermalSensor | drift=66 µs, latency=564 µs, deadline_miss=false
+[5.949s] PREEMPTION: Thermal task preempts lower priority
+[5.950s] TASK_EXECUTION: ThermalSensor | drift=535 µs, latency=564 µs, deadline_miss=false
+[5.953s] TASK_EXECUTION: RadiationSensor | drift=762 µs, latency=564 µs, deadline_miss=false
+[5.999s] PREEMPTION: Thermal task preempts lower priority
+[6.000s] TASK_EXECUTION: ThermalSensor | drift=107 µs, latency=564 µs, deadline_miss=false
+[6.053s] TASK_EXECUTION: ThermalSensor | drift=457 µs, latency=689 µs, deadline_miss=false
+[6.056s] TASK_EXECUTION: RadiationSensor | drift=3096 µs, latency=526 µs, deadline_miss=false
+[6.060s] TASK_EXECUTION: PayloadSensor | drift=3830 µs, latency=565 µs, deadline_miss=false
+[6.099s] PREEMPTION: Thermal task preempts lower priority
+[6.099s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 3522 µs > 1ms threshold
+[6.102s] TASK_EXECUTION: ThermalSensor | drift=308 µs, latency=565 µs, deadline_miss=false
+[6.150s] PREEMPTION: Thermal task preempts lower priority
+[6.152s] TASK_EXECUTION: ThermalSensor | drift=558 µs, latency=564 µs, deadline_miss=false
+[6.156s] TASK_EXECUTION: RadiationSensor | drift=35 µs, latency=569 µs, deadline_miss=false
+[6.200s] PREEMPTION: Thermal task preempts lower priority
+[6.202s] TASK_EXECUTION: ThermalSensor | drift=77 µs, latency=526 µs, deadline_miss=false
+[6.250s] PREEMPTION: Thermal task preempts lower priority
+[6.252s] TASK_EXECUTION: ThermalSensor | drift=231 µs, latency=693 µs, deadline_miss=false
+[6.256s] TASK_EXECUTION: RadiationSensor | drift=182 µs, latency=565 µs, deadline_miss=false
+[6.260s] TASK_EXECUTION: PayloadSensor | drift=262 µs, latency=563 µs, deadline_miss=false
+[6.300s] PREEMPTION: Thermal task preempts lower priority
+[6.303s] TASK_EXECUTION: ThermalSensor | drift=485 µs, latency=563 µs, deadline_miss=false
+[6.352s] TASK_EXECUTION: ThermalSensor | drift=174 µs, latency=562 µs, deadline_miss=false
+[6.357s] TASK_EXECUTION: RadiationSensor | drift=111 µs, latency=563 µs, deadline_miss=false
+[6.401s] PREEMPTION: Thermal task preempts lower priority
+[6.403s] TASK_EXECUTION: ThermalSensor | drift=211 µs, latency=524 µs, deadline_miss=false
+[6.451s] PREEMPTION: Thermal task preempts lower priority
+[6.453s] TASK_EXECUTION: ThermalSensor | drift=318 µs, latency=649 µs, deadline_miss=false
+[6.457s] TASK_EXECUTION: RadiationSensor | drift=509 µs, latency=596 µs, deadline_miss=false
+[6.461s] TASK_EXECUTION: PayloadSensor | drift=684 µs, latency=1013 µs, deadline_miss=false
+[6.501s] PREEMPTION: Thermal task preempts lower priority
+[6.503s] TASK_EXECUTION: ThermalSensor | drift=482 µs, latency=563 µs, deadline_miss=false
+[6.552s] PREEMPTION: Thermal task preempts lower priority
+[6.554s] TASK_EXECUTION: ThermalSensor | drift=282 µs, latency=1036 µs, deadline_miss=false
+[6.557s] TASK_EXECUTION: RadiationSensor | drift=156 µs, latency=564 µs, deadline_miss=false
+[6.602s] PREEMPTION: Thermal task preempts lower priority
+[6.604s] TASK_EXECUTION: ThermalSensor | drift=198 µs, latency=717 µs, deadline_miss=false
+[6.654s] TASK_EXECUTION: ThermalSensor | drift=132 µs, latency=562 µs, deadline_miss=false
+[6.657s] TASK_EXECUTION: RadiationSensor | drift=177 µs, latency=563 µs, deadline_miss=false
+[6.661s] TASK_EXECUTION: PayloadSensor | drift=252 µs, latency=562 µs, deadline_miss=false
+[6.702s] PREEMPTION: Thermal task preempts lower priority
+[6.704s] TASK_EXECUTION: ThermalSensor | drift=226 µs, latency=551 µs, deadline_miss=false
+[6.753s] PREEMPTION: Thermal task preempts lower priority
+[6.755s] TASK_EXECUTION: ThermalSensor | drift=584 µs, latency=1008 µs, deadline_miss=false
+[6.758s] TASK_EXECUTION: RadiationSensor | drift=176 µs, latency=525 µs, deadline_miss=false
+[6.803s] PREEMPTION: Thermal task preempts lower priority
+[6.806s] TASK_EXECUTION: ThermalSensor | drift=534 µs, latency=646 µs, deadline_miss=false
+[6.853s] PREEMPTION: Thermal task preempts lower priority
+[6.856s] TASK_EXECUTION: ThermalSensor | drift=328 µs, latency=589 µs, deadline_miss=false
+[6.858s] TASK_EXECUTION: RadiationSensor | drift=822 µs, latency=576 µs, deadline_miss=false
+[6.862s] TASK_EXECUTION: PayloadSensor | drift=998 µs, latency=591 µs, deadline_miss=false
+[6.904s] PREEMPTION: Thermal task preempts lower priority
+[6.906s] TASK_EXECUTION: ThermalSensor | drift=560 µs, latency=594 µs, deadline_miss=false
+[6.957s] TASK_EXECUTION: ThermalSensor | drift=423 µs, latency=450 µs, deadline_miss=false
+[6.959s] TASK_EXECUTION: RadiationSensor | drift=820 µs, latency=583 µs, deadline_miss=false
+[7.005s] PREEMPTION: Thermal task preempts lower priority
+[7.007s] TASK_EXECUTION: ThermalSensor | drift=449 µs, latency=564 µs, deadline_miss=false
+[7.055s] PREEMPTION: Thermal task preempts lower priority
+[7.058s] TASK_EXECUTION: ThermalSensor | drift=529 µs, latency=625 µs, deadline_miss=false
+[7.061s] TASK_EXECUTION: RadiationSensor | drift=1528 µs, latency=596 µs, deadline_miss=false
+[7.065s] TASK_EXECUTION: PayloadSensor | drift=2491 µs, latency=518 µs, deadline_miss=false
+[7.105s] PREEMPTION: Thermal task preempts lower priority
+[7.105s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2121 µs > 1ms threshold
+[7.108s] TASK_EXECUTION: ThermalSensor | drift=370 µs, latency=576 µs, deadline_miss=false
+[7.156s] PREEMPTION: Thermal task preempts lower priority
+[7.158s] TASK_EXECUTION: ThermalSensor | drift=174 µs, latency=548 µs, deadline_miss=false
+[7.161s] TASK_EXECUTION: RadiationSensor | drift=299 µs, latency=565 µs, deadline_miss=false
+[7.206s] PREEMPTION: Thermal task preempts lower priority
+[7.208s] TASK_EXECUTION: ThermalSensor | drift=460 µs, latency=587 µs, deadline_miss=false
+[7.259s] TASK_EXECUTION: ThermalSensor | drift=364 µs, latency=572 µs, deadline_miss=false
+[7.262s] TASK_EXECUTION: RadiationSensor | drift=735 µs, latency=600 µs, deadline_miss=false
+[7.265s] TASK_EXECUTION: PayloadSensor | drift=962 µs, latency=561 µs, deadline_miss=false
+[7.307s] PREEMPTION: Thermal task preempts lower priority
+[7.309s] TASK_EXECUTION: ThermalSensor | drift=282 µs, latency=572 µs, deadline_miss=false
+[7.357s] PREEMPTION: Thermal task preempts lower priority
+[7.359s] TASK_EXECUTION: ThermalSensor | drift=339 µs, latency=565 µs, deadline_miss=false
+[7.362s] TASK_EXECUTION: RadiationSensor | drift=463 µs, latency=564 µs, deadline_miss=false
+[7.407s] PREEMPTION: Thermal task preempts lower priority
+[7.409s] TASK_EXECUTION: ThermalSensor | drift=129 µs, latency=585 µs, deadline_miss=false
+[7.458s] PREEMPTION: Thermal task preempts lower priority
+[7.458s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1337 µs > 1ms threshold
+[7.461s] TASK_EXECUTION: ThermalSensor | drift=1466 µs, latency=516 µs, deadline_miss=false
+[7.463s] TASK_EXECUTION: RadiationSensor | drift=1248 µs, latency=533 µs, deadline_miss=false
+[7.467s] TASK_EXECUTION: PayloadSensor | drift=1620 µs, latency=563 µs, deadline_miss=false
+[7.508s] PREEMPTION: Thermal task preempts lower priority
+[7.508s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1476 µs > 1ms threshold
+[7.510s] TASK_EXECUTION: ThermalSensor | drift=144 µs, latency=581 µs, deadline_miss=false
+[7.560s] TASK_EXECUTION: ThermalSensor | drift=6 µs, latency=543 µs, deadline_miss=false
+[7.564s] TASK_EXECUTION: RadiationSensor | drift=284 µs, latency=540 µs, deadline_miss=false
+[7.609s] PREEMPTION: Thermal task preempts lower priority
+[7.611s] TASK_EXECUTION: ThermalSensor | drift=450 µs, latency=564 µs, deadline_miss=false
+[7.659s] PREEMPTION: Thermal task preempts lower priority
+[7.661s] TASK_EXECUTION: ThermalSensor | drift=413 µs, latency=564 µs, deadline_miss=false
+[7.664s] TASK_EXECUTION: RadiationSensor | drift=304 µs, latency=564 µs, deadline_miss=false
+[7.668s] TASK_EXECUTION: PayloadSensor | drift=597 µs, latency=1558 µs, deadline_miss=false
+[7.709s] PREEMPTION: Thermal task preempts lower priority
+[7.711s] TASK_EXECUTION: ThermalSensor | drift=122 µs, latency=564 µs, deadline_miss=false
+[7.760s] PREEMPTION: Thermal task preempts lower priority
+[7.761s] TASK_EXECUTION: ThermalSensor | drift=267 µs, latency=617 µs, deadline_miss=false
+[7.764s] TASK_EXECUTION: RadiationSensor | drift=23 µs, latency=564 µs, deadline_miss=false
+[7.810s] PREEMPTION: Thermal task preempts lower priority
+[7.811s] TASK_EXECUTION: ThermalSensor | drift=336 µs, latency=560 µs, deadline_miss=false
+[7.862s] TASK_EXECUTION: ThermalSensor | drift=401 µs, latency=549 µs, deadline_miss=false
+[7.865s] TASK_EXECUTION: RadiationSensor | drift=500 µs, latency=562 µs, deadline_miss=false
+[7.869s] TASK_EXECUTION: PayloadSensor | drift=662 µs, latency=593 µs, deadline_miss=false
+[7.911s] PREEMPTION: Thermal task preempts lower priority
+[7.912s] TASK_EXECUTION: ThermalSensor | drift=514 µs, latency=562 µs, deadline_miss=false
+[7.962s] PREEMPTION: Thermal task preempts lower priority
+[7.963s] TASK_EXECUTION: ThermalSensor | drift=1148 µs, latency=534 µs, deadline_miss=false
+[7.966s] TASK_EXECUTION: RadiationSensor | drift=1501 µs, latency=562 µs, deadline_miss=false
+[8.012s] PREEMPTION: Thermal task preempts lower priority
+[8.012s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1366 µs > 1ms threshold
+[8.014s] TASK_EXECUTION: ThermalSensor | drift=135 µs, latency=537 µs, deadline_miss=false
+[8.062s] PREEMPTION: Thermal task preempts lower priority
+[8.064s] TASK_EXECUTION: ThermalSensor | drift=256 µs, latency=562 µs, deadline_miss=false
+[8.067s] TASK_EXECUTION: RadiationSensor | drift=321 µs, latency=592 µs, deadline_miss=false
+[8.070s] TASK_EXECUTION: PayloadSensor | drift=2120 µs, latency=563 µs, deadline_miss=false
+[8.113s] PREEMPTION: Thermal task preempts lower priority
+[8.115s] TASK_EXECUTION: ThermalSensor | drift=1390 µs, latency=528 µs, deadline_miss=false
+[8.165s] TASK_EXECUTION: ThermalSensor | drift=431 µs, latency=560 µs, deadline_miss=false
+[8.168s] TASK_EXECUTION: RadiationSensor | drift=1613 µs, latency=564 µs, deadline_miss=false
+[8.214s] PREEMPTION: Thermal task preempts lower priority
+[8.214s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1419 µs > 1ms threshold
+[8.215s] TASK_EXECUTION: ThermalSensor | drift=194 µs, latency=565 µs, deadline_miss=false
+[8.264s] PREEMPTION: Thermal task preempts lower priority
+[8.270s] TASK_EXECUTION: ThermalSensor | drift=338 µs, latency=4806 µs, deadline_miss=false
+[8.273s] TASK_EXECUTION: RadiationSensor | drift=5253 µs, latency=557 µs, deadline_miss=false
+[8.276s] TASK_EXECUTION: PayloadSensor | drift=6407 µs, latency=556 µs, deadline_miss=false
+[8.314s] PREEMPTION: Thermal task preempts lower priority
+[8.314s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 6236 µs > 1ms threshold
+[8.316s] TASK_EXECUTION: ThermalSensor | drift=171 µs, latency=649 µs, deadline_miss=false
+[8.364s] PREEMPTION: Thermal task preempts lower priority
+[8.366s] TASK_EXECUTION: ThermalSensor | drift=304 µs, latency=585 µs, deadline_miss=false
+[8.373s] TASK_EXECUTION: RadiationSensor | drift=212 µs, latency=520 µs, deadline_miss=false
+[8.415s] PREEMPTION: Thermal task preempts lower priority
+[8.417s] TASK_EXECUTION: ThermalSensor | drift=334 µs, latency=735 µs, deadline_miss=false
+[8.468s] TASK_EXECUTION: ThermalSensor | drift=306 µs, latency=1026 µs, deadline_miss=false
+[8.474s] TASK_EXECUTION: RadiationSensor | drift=233 µs, latency=694 µs, deadline_miss=false
+[8.478s] TASK_EXECUTION: PayloadSensor | drift=745 µs, latency=694 µs, deadline_miss=false
+[8.516s] PREEMPTION: Thermal task preempts lower priority
+[8.523s] TASK_EXECUTION: ThermalSensor | drift=1298 µs, latency=963 µs, deadline_miss=false
+[8.566s] PREEMPTION: Thermal task preempts lower priority
+[8.566s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1198 µs > 1ms threshold
+[8.568s] TASK_EXECUTION: ThermalSensor | drift=100 µs, latency=548 µs, deadline_miss=false
+[8.574s] TASK_EXECUTION: RadiationSensor | drift=101 µs, latency=661 µs, deadline_miss=false
+[8.616s] PREEMPTION: Thermal task preempts lower priority
+[8.618s] TASK_EXECUTION: ThermalSensor | drift=274 µs, latency=562 µs, deadline_miss=false
+[8.667s] PREEMPTION: Thermal task preempts lower priority
+[8.669s] TASK_EXECUTION: ThermalSensor | drift=375 µs, latency=599 µs, deadline_miss=false
+[8.674s] TASK_EXECUTION: RadiationSensor | drift=484 µs, latency=545 µs, deadline_miss=false
+[8.677s] TASK_EXECUTION: PayloadSensor | drift=292 µs, latency=561 µs, deadline_miss=false
+[8.717s] PREEMPTION: Thermal task preempts lower priority
+[8.719s] TASK_EXECUTION: ThermalSensor | drift=447 µs, latency=562 µs, deadline_miss=false
+[8.770s] TASK_EXECUTION: ThermalSensor | drift=380 µs, latency=531 µs, deadline_miss=false
+[8.775s] TASK_EXECUTION: RadiationSensor | drift=115 µs, latency=578 µs, deadline_miss=false
+[8.818s] PREEMPTION: Thermal task preempts lower priority
+[8.820s] TASK_EXECUTION: ThermalSensor | drift=548 µs, latency=431 µs, deadline_miss=false
+[8.868s] PREEMPTION: Thermal task preempts lower priority
+[8.871s] TASK_EXECUTION: ThermalSensor | drift=465 µs, latency=587 µs, deadline_miss=false
+[8.875s] TASK_EXECUTION: RadiationSensor | drift=525 µs, latency=557 µs, deadline_miss=false
+[8.878s] TASK_EXECUTION: PayloadSensor | drift=439 µs, latency=566 µs, deadline_miss=false
+[8.919s] PREEMPTION: Thermal task preempts lower priority
+[8.921s] TASK_EXECUTION: ThermalSensor | drift=578 µs, latency=797 µs, deadline_miss=false
+[8.969s] PREEMPTION: Thermal task preempts lower priority
+[8.971s] TASK_EXECUTION: ThermalSensor | drift=87 µs, latency=550 µs, deadline_miss=false
+[8.975s] TASK_EXECUTION: RadiationSensor | drift=194 µs, latency=712 µs, deadline_miss=false
+[9.020s] PREEMPTION: Thermal task preempts lower priority
+[9.021s] TASK_EXECUTION: ThermalSensor | drift=681 µs, latency=574 µs, deadline_miss=false
+[9.077s] TASK_EXECUTION: ThermalSensor | drift=510 µs, latency=2810 µs, deadline_miss=false
+[9.079s] TASK_EXECUTION: RadiationSensor | drift=3744 µs, latency=565 µs, deadline_miss=false
+[9.086s] TASK_EXECUTION: PayloadSensor | drift=4163 µs, latency=609 µs, deadline_miss=false
+[9.120s] PREEMPTION: Thermal task preempts lower priority
+[9.120s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 4032 µs > 1ms threshold
+[9.122s] TASK_EXECUTION: ThermalSensor | drift=131 µs, latency=547 µs, deadline_miss=false
+[9.171s] PREEMPTION: Thermal task preempts lower priority
+[9.171s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1192 µs > 1ms threshold
+[9.174s] TASK_EXECUTION: ThermalSensor | drift=1323 µs, latency=867 µs, deadline_miss=false
+[9.179s] TASK_EXECUTION: RadiationSensor | drift=57 µs, latency=532 µs, deadline_miss=false
+[9.222s] PREEMPTION: Thermal task preempts lower priority
+[9.223s] TASK_EXECUTION: ThermalSensor | drift=279 µs, latency=572 µs, deadline_miss=false
+[9.272s] PREEMPTION: Thermal task preempts lower priority
+[9.274s] TASK_EXECUTION: ThermalSensor | drift=560 µs, latency=515 µs, deadline_miss=false
+[9.279s] TASK_EXECUTION: RadiationSensor | drift=417 µs, latency=620 µs, deadline_miss=false
+[9.283s] TASK_EXECUTION: PayloadSensor | drift=599 µs, latency=622 µs, deadline_miss=false
+[9.322s] PREEMPTION: Thermal task preempts lower priority
+[9.324s] TASK_EXECUTION: ThermalSensor | drift=371 µs, latency=583 µs, deadline_miss=false
+[9.375s] TASK_EXECUTION: ThermalSensor | drift=366 µs, latency=579 µs, deadline_miss=false
+[9.380s] TASK_EXECUTION: RadiationSensor | drift=504 µs, latency=557 µs, deadline_miss=false
+[9.423s] PREEMPTION: Thermal task preempts lower priority
+[9.425s] TASK_EXECUTION: ThermalSensor | drift=197 µs, latency=525 µs, deadline_miss=false
+[9.473s] PREEMPTION: Thermal task preempts lower priority
+[9.475s] TASK_EXECUTION: ThermalSensor | drift=116 µs, latency=804 µs, deadline_miss=false
+[9.481s] TASK_EXECUTION: RadiationSensor | drift=4 µs, latency=1455 µs, deadline_miss=false
+[9.485s] TASK_EXECUTION: PayloadSensor | drift=1172 µs, latency=671 µs, deadline_miss=false
+[9.523s] PREEMPTION: Thermal task preempts lower priority
+[9.526s] TASK_EXECUTION: ThermalSensor | drift=563 µs, latency=589 µs, deadline_miss=false
+[9.574s] PREEMPTION: Thermal task preempts lower priority
+[9.576s] TASK_EXECUTION: ThermalSensor | drift=532 µs, latency=560 µs, deadline_miss=false
+[9.580s] TASK_EXECUTION: RadiationSensor | drift=47 µs, latency=559 µs, deadline_miss=false
+[9.624s] PREEMPTION: Thermal task preempts lower priority
+[9.626s] TASK_EXECUTION: ThermalSensor | drift=174 µs, latency=559 µs, deadline_miss=false
+[9.624s] DEGRADED_MODE: ENABLED
+[9.676s] TASK_EXECUTION: ThermalSensor | drift=222 µs, latency=528 µs, deadline_miss=false
+[9.674s] DEGRADED_MODE: ENABLED
+[9.680s] TASK_EXECUTION: RadiationSensor | drift=288 µs, latency=582 µs, deadline_miss=false
+[9.679s] DEGRADED_MODE: ENABLED
+[9.684s] TASK_EXECUTION: PayloadSensor | drift=423 µs, latency=635 µs, deadline_miss=false
+[9.682s] DEGRADED_MODE: ENABLED
+[9.725s] PREEMPTION: Thermal task preempts lower priority
+[9.727s] TASK_EXECUTION: ThermalSensor | drift=498 µs, latency=547 µs, deadline_miss=false
+[9.725s] DEGRADED_MODE: ENABLED
+[9.775s] PREEMPTION: Thermal task preempts lower priority
+[9.777s] TASK_EXECUTION: ThermalSensor | drift=459 µs, latency=528 µs, deadline_miss=false
+[9.775s] DEGRADED_MODE: ENABLED
+[9.781s] TASK_EXECUTION: RadiationSensor | drift=398 µs, latency=554 µs, deadline_miss=false
+[9.779s] DEGRADED_MODE: ENABLED
+[9.826s] PREEMPTION: Thermal task preempts lower priority
+[9.828s] TASK_EXECUTION: ThermalSensor | drift=596 µs, latency=622 µs, deadline_miss=false
+[9.826s] DEGRADED_MODE: ENABLED
+[9.876s] PREEMPTION: Thermal task preempts lower priority
+[9.877s] TASK_EXECUTION: ThermalSensor | drift=83 µs, latency=562 µs, deadline_miss=false
+[9.876s] DEGRADED_MODE: ENABLED
+[9.881s] TASK_EXECUTION: RadiationSensor | drift=517 µs, latency=564 µs, deadline_miss=false
+[9.879s] DEGRADED_MODE: ENABLED
+[9.884s] TASK_EXECUTION: PayloadSensor | drift=9 µs, latency=566 µs, deadline_miss=false
+[9.882s] DEGRADED_MODE: ENABLED
+[9.926s] PREEMPTION: Thermal task preempts lower priority
+[9.928s] TASK_EXECUTION: ThermalSensor | drift=747 µs, latency=325 µs, deadline_miss=false
+[9.926s] DEGRADED_MODE: ENABLED
+[9.979s] TASK_EXECUTION: ThermalSensor | drift=214 µs, latency=598 µs, deadline_miss=false
+[9.976s] DEGRADED_MODE: ENABLED
+[9.982s] TASK_EXECUTION: RadiationSensor | drift=767 µs, latency=563 µs, deadline_miss=false
+[9.980s] DEGRADED_MODE: ENABLED
+[10.000s] DOWNLINK: VISIBILITY_WINDOW_OPENED
+[10.000s] DOWNLINK: PACKET_PREPARED: 174 samples, 1740 bytes
+[10.000s] DOWNLINK: PACKET_TRANSMITTED: latency=0 µs
+[10.027s] PREEMPTION: Thermal task preempts lower priority
+[10.029s] TASK_EXECUTION: ThermalSensor | drift=630 µs, latency=552 µs, deadline_miss=false
+[10.077s] PREEMPTION: Thermal task preempts lower priority
+[10.079s] TASK_EXECUTION: ThermalSensor | drift=266 µs, latency=562 µs, deadline_miss=false
+[10.082s] TASK_EXECUTION: RadiationSensor | drift=241 µs, latency=564 µs, deadline_miss=false
+[10.085s] TASK_EXECUTION: PayloadSensor | drift=1000 µs, latency=565 µs, deadline_miss=false
+[10.127s] PREEMPTION: Thermal task preempts lower priority
+[10.130s] TASK_EXECUTION: ThermalSensor | drift=340 µs, latency=594 µs, deadline_miss=false
+[10.178s] PREEMPTION: Thermal task preempts lower priority
+[10.180s] TASK_EXECUTION: ThermalSensor | drift=273 µs, latency=587 µs, deadline_miss=false
+[10.183s] TASK_EXECUTION: RadiationSensor | drift=586 µs, latency=554 µs, deadline_miss=false
+[10.228s] PREEMPTION: Thermal task preempts lower priority
+[10.231s] TASK_EXECUTION: ThermalSensor | drift=453 µs, latency=1231 µs, deadline_miss=false
+[10.281s] TASK_EXECUTION: ThermalSensor | drift=450 µs, latency=572 µs, deadline_miss=false
+[10.283s] TASK_EXECUTION: RadiationSensor | drift=811 µs, latency=554 µs, deadline_miss=false
+[10.287s] TASK_EXECUTION: PayloadSensor | drift=1445 µs, latency=589 µs, deadline_miss=false
+[10.329s] PREEMPTION: Thermal task preempts lower priority
+[10.329s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1327 µs > 1ms threshold
+[10.331s] TASK_EXECUTION: ThermalSensor | drift=118 µs, latency=543 µs, deadline_miss=false
+[10.379s] PREEMPTION: Thermal task preempts lower priority
+[10.381s] TASK_EXECUTION: ThermalSensor | drift=510 µs, latency=552 µs, deadline_miss=false
+[10.384s] TASK_EXECUTION: RadiationSensor | drift=501 µs, latency=526 µs, deadline_miss=false
+[10.430s] PREEMPTION: Thermal task preempts lower priority
+[10.435s] TASK_EXECUTION: ThermalSensor | drift=506 µs, latency=2588 µs, deadline_miss=false
+[10.480s] PREEMPTION: Thermal task preempts lower priority
+[10.482s] TASK_EXECUTION: ThermalSensor | drift=502 µs, latency=548 µs, deadline_miss=false
+[10.484s] TASK_EXECUTION: RadiationSensor | drift=529 µs, latency=562 µs, deadline_miss=false
+[10.488s] TASK_EXECUTION: PayloadSensor | drift=991 µs, latency=528 µs, deadline_miss=false
+[10.530s] PREEMPTION: Thermal task preempts lower priority
+[10.534s] TASK_EXECUTION: ThermalSensor | drift=527 µs, latency=2700 µs, deadline_miss=false
+[10.583s] TASK_EXECUTION: ThermalSensor | drift=58 µs, latency=575 µs, deadline_miss=false
+[10.585s] TASK_EXECUTION: RadiationSensor | drift=783 µs, latency=525 µs, deadline_miss=false
+[10.631s] PREEMPTION: Thermal task preempts lower priority
+[10.633s] TASK_EXECUTION: ThermalSensor | drift=204 µs, latency=563 µs, deadline_miss=false
+[10.681s] PREEMPTION: Thermal task preempts lower priority
+[10.683s] TASK_EXECUTION: ThermalSensor | drift=309 µs, latency=501 µs, deadline_miss=false
+[10.686s] TASK_EXECUTION: RadiationSensor | drift=404 µs, latency=581 µs, deadline_miss=false
+[10.689s] TASK_EXECUTION: PayloadSensor | drift=1513 µs, latency=590 µs, deadline_miss=false
+[10.731s] PREEMPTION: Thermal task preempts lower priority
+[10.733s] TASK_EXECUTION: ThermalSensor | drift=543 µs, latency=553 µs, deadline_miss=false
+[10.781s] PREEMPTION: Thermal task preempts lower priority
+[10.784s] TASK_EXECUTION: ThermalSensor | drift=122 µs, latency=563 µs, deadline_miss=false
+[10.787s] TASK_EXECUTION: RadiationSensor | drift=626 µs, latency=1124 µs, deadline_miss=false
+[10.832s] PREEMPTION: Thermal task preempts lower priority
+[10.834s] TASK_EXECUTION: ThermalSensor | drift=431 µs, latency=537 µs, deadline_miss=false
+[10.884s] TASK_EXECUTION: ThermalSensor | drift=467 µs, latency=563 µs, deadline_miss=false
+[10.887s] TASK_EXECUTION: RadiationSensor | drift=356 µs, latency=375 µs, deadline_miss=false
+[10.890s] TASK_EXECUTION: PayloadSensor | drift=1277 µs, latency=524 µs, deadline_miss=false
+[10.932s] PREEMPTION: Thermal task preempts lower priority
+[10.932s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1060 µs > 1ms threshold
+[10.934s] TASK_EXECUTION: ThermalSensor | drift=217 µs, latency=567 µs, deadline_miss=false
+[10.983s] PREEMPTION: Thermal task preempts lower priority
+[10.985s] TASK_EXECUTION: ThermalSensor | drift=136 µs, latency=547 µs, deadline_miss=false
+[10.988s] TASK_EXECUTION: RadiationSensor | drift=791 µs, latency=1061 µs, deadline_miss=false
+[11.033s] PREEMPTION: Thermal task preempts lower priority
+[11.035s] TASK_EXECUTION: ThermalSensor | drift=537 µs, latency=562 µs, deadline_miss=false
+[11.083s] PREEMPTION: Thermal task preempts lower priority
+[11.086s] TASK_EXECUTION: ThermalSensor | drift=379 µs, latency=569 µs, deadline_miss=false
+[11.088s] TASK_EXECUTION: RadiationSensor | drift=802 µs, latency=559 µs, deadline_miss=false
+[11.092s] TASK_EXECUTION: PayloadSensor | drift=1191 µs, latency=533 µs, deadline_miss=false
+[11.133s] PREEMPTION: Thermal task preempts lower priority
+[11.133s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1004 µs > 1ms threshold
+[11.135s] TASK_EXECUTION: ThermalSensor | drift=187 µs, latency=559 µs, deadline_miss=false
+[11.186s] TASK_EXECUTION: ThermalSensor | drift=310 µs, latency=564 µs, deadline_miss=false
+[11.189s] TASK_EXECUTION: RadiationSensor | drift=357 µs, latency=563 µs, deadline_miss=false
+[11.234s] PREEMPTION: Thermal task preempts lower priority
+[11.236s] TASK_EXECUTION: ThermalSensor | drift=219 µs, latency=500 µs, deadline_miss=false
+[11.284s] PREEMPTION: Thermal task preempts lower priority
+[11.286s] TASK_EXECUTION: ThermalSensor | drift=301 µs, latency=563 µs, deadline_miss=false
+[11.289s] TASK_EXECUTION: RadiationSensor | drift=41 µs, latency=561 µs, deadline_miss=false
+[11.292s] TASK_EXECUTION: PayloadSensor | drift=159 µs, latency=578 µs, deadline_miss=false
+[11.335s] PREEMPTION: Thermal task preempts lower priority
+[11.337s] TASK_EXECUTION: ThermalSensor | drift=452 µs, latency=565 µs, deadline_miss=false
+[11.385s] PREEMPTION: Thermal task preempts lower priority
+[11.387s] TASK_EXECUTION: ThermalSensor | drift=386 µs, latency=556 µs, deadline_miss=false
+[11.391s] TASK_EXECUTION: RadiationSensor | drift=1246 µs, latency=1390 µs, deadline_miss=false
+[11.435s] PREEMPTION: Thermal task preempts lower priority
+[11.435s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1002 µs > 1ms threshold
+[11.438s] TASK_EXECUTION: ThermalSensor | drift=244 µs, latency=314 µs, deadline_miss=false
+[11.488s] TASK_EXECUTION: ThermalSensor | drift=240 µs, latency=1105 µs, deadline_miss=false
+[11.490s] TASK_EXECUTION: RadiationSensor | drift=615 µs, latency=539 µs, deadline_miss=false
+[11.494s] TASK_EXECUTION: PayloadSensor | drift=1884 µs, latency=548 µs, deadline_miss=false
+[11.536s] PREEMPTION: Thermal task preempts lower priority
+[11.536s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1144 µs > 1ms threshold
+[11.538s] TASK_EXECUTION: ThermalSensor | drift=740 µs, latency=568 µs, deadline_miss=false
+[11.586s] PREEMPTION: Thermal task preempts lower priority
+[11.588s] TASK_EXECUTION: ThermalSensor | drift=583 µs, latency=521 µs, deadline_miss=false
+[11.591s] TASK_EXECUTION: RadiationSensor | drift=721 µs, latency=677 µs, deadline_miss=false
+[11.637s] PREEMPTION: Thermal task preempts lower priority
+[11.639s] TASK_EXECUTION: ThermalSensor | drift=480 µs, latency=564 µs, deadline_miss=false
+[11.687s] PREEMPTION: Thermal task preempts lower priority
+[11.689s] TASK_EXECUTION: ThermalSensor | drift=109 µs, latency=596 µs, deadline_miss=false
+[11.692s] TASK_EXECUTION: RadiationSensor | drift=562 µs, latency=566 µs, deadline_miss=false
+[11.697s] TASK_EXECUTION: PayloadSensor | drift=1576 µs, latency=1281 µs, deadline_miss=false
+[11.737s] PREEMPTION: Thermal task preempts lower priority
+[11.737s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1519 µs > 1ms threshold
+[11.740s] TASK_EXECUTION: ThermalSensor | drift=57 µs, latency=1267 µs, deadline_miss=false
+[11.790s] TASK_EXECUTION: ThermalSensor | drift=966 µs, latency=564 µs, deadline_miss=false
+[11.793s] TASK_EXECUTION: RadiationSensor | drift=987 µs, latency=568 µs, deadline_miss=false
+[11.838s] PREEMPTION: Thermal task preempts lower priority
+[11.840s] TASK_EXECUTION: ThermalSensor | drift=382 µs, latency=559 µs, deadline_miss=false
+[11.888s] PREEMPTION: Thermal task preempts lower priority
+[11.891s] TASK_EXECUTION: ThermalSensor | drift=103 µs, latency=676 µs, deadline_miss=false
+[11.894s] TASK_EXECUTION: RadiationSensor | drift=1054 µs, latency=599 µs, deadline_miss=false
+[11.897s] TASK_EXECUTION: PayloadSensor | drift=1786 µs, latency=563 µs, deadline_miss=false
+[11.941s] PREEMPTION: Thermal task preempts lower priority
+[11.943s] TASK_EXECUTION: ThermalSensor | drift=2667 µs, latency=554 µs, deadline_miss=false
+[11.991s] PREEMPTION: Thermal task preempts lower priority
+[11.991s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2316 µs > 1ms threshold
+[11.993s] TASK_EXECUTION: ThermalSensor | drift=351 µs, latency=572 µs, deadline_miss=false
+[11.996s] TASK_EXECUTION: RadiationSensor | drift=2234 µs, latency=551 µs, deadline_miss=false
+[12.042s] PREEMPTION: Thermal task preempts lower priority
+[12.042s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1451 µs > 1ms threshold
+[12.044s] TASK_EXECUTION: ThermalSensor | drift=783 µs, latency=524 µs, deadline_miss=false
+[12.094s] TASK_EXECUTION: ThermalSensor | drift=35 µs, latency=549 µs, deadline_miss=false
+[12.096s] TASK_EXECUTION: RadiationSensor | drift=384 µs, latency=537 µs, deadline_miss=false
+[12.100s] TASK_EXECUTION: PayloadSensor | drift=2516 µs, latency=544 µs, deadline_miss=false
+[12.142s] PREEMPTION: Thermal task preempts lower priority
+[12.142s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2124 µs > 1ms threshold
+[12.144s] TASK_EXECUTION: ThermalSensor | drift=392 µs, latency=549 µs, deadline_miss=false
+[12.193s] PREEMPTION: Thermal task preempts lower priority
+[12.195s] TASK_EXECUTION: ThermalSensor | drift=627 µs, latency=573 µs, deadline_miss=false
+[12.198s] TASK_EXECUTION: RadiationSensor | drift=1290 µs, latency=564 µs, deadline_miss=false
+[12.243s] PREEMPTION: Thermal task preempts lower priority
+[12.243s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1219 µs > 1ms threshold
+[12.245s] TASK_EXECUTION: ThermalSensor | drift=71 µs, latency=561 µs, deadline_miss=false
+[12.293s] PREEMPTION: Thermal task preempts lower priority
+[12.294s] TASK_EXECUTION: ThermalSensor | drift=76 µs, latency=547 µs, deadline_miss=false
+[12.298s] TASK_EXECUTION: RadiationSensor | drift=59 µs, latency=555 µs, deadline_miss=false
+[12.301s] TASK_EXECUTION: PayloadSensor | drift=1466 µs, latency=557 µs, deadline_miss=false
+[12.343s] PREEMPTION: Thermal task preempts lower priority
+[12.343s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1104 µs > 1ms threshold
+[12.345s] TASK_EXECUTION: ThermalSensor | drift=362 µs, latency=550 µs, deadline_miss=false
+[12.396s] TASK_EXECUTION: ThermalSensor | drift=456 µs, latency=565 µs, deadline_miss=false
+[12.399s] TASK_EXECUTION: RadiationSensor | drift=592 µs, latency=376 µs, deadline_miss=false
+[12.444s] PREEMPTION: Thermal task preempts lower priority
+[12.446s] TASK_EXECUTION: ThermalSensor | drift=534 µs, latency=611 µs, deadline_miss=false
+[12.494s] PREEMPTION: Thermal task preempts lower priority
+[12.498s] TASK_EXECUTION: ThermalSensor | drift=520 µs, latency=711 µs, deadline_miss=false
+[12.501s] TASK_EXECUTION: RadiationSensor | drift=2179 µs, latency=562 µs, deadline_miss=false
+[12.504s] TASK_EXECUTION: PayloadSensor | drift=2750 µs, latency=577 µs, deadline_miss=false
+[12.545s] PREEMPTION: Thermal task preempts lower priority
+[12.545s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2239 µs > 1ms threshold
+[12.547s] TASK_EXECUTION: ThermalSensor | drift=511 µs, latency=560 µs, deadline_miss=false
+[12.595s] PREEMPTION: Thermal task preempts lower priority
+[12.597s] TASK_EXECUTION: ThermalSensor | drift=418 µs, latency=453 µs, deadline_miss=false
+[12.601s] TASK_EXECUTION: RadiationSensor | drift=392 µs, latency=568 µs, deadline_miss=false
+[12.646s] PREEMPTION: Thermal task preempts lower priority
+[12.648s] TASK_EXECUTION: ThermalSensor | drift=681 µs, latency=578 µs, deadline_miss=false
+[12.698s] TASK_EXECUTION: ThermalSensor | drift=650 µs, latency=534 µs, deadline_miss=false
+[12.701s] TASK_EXECUTION: RadiationSensor | drift=197 µs, latency=529 µs, deadline_miss=false
+[12.705s] TASK_EXECUTION: PayloadSensor | drift=504 µs, latency=558 µs, deadline_miss=false
+[12.747s] PREEMPTION: Thermal task preempts lower priority
+[12.749s] TASK_EXECUTION: ThermalSensor | drift=578 µs, latency=563 µs, deadline_miss=false
+[12.797s] PREEMPTION: Thermal task preempts lower priority
+[12.799s] TASK_EXECUTION: ThermalSensor | drift=353 µs, latency=553 µs, deadline_miss=false
+[12.802s] TASK_EXECUTION: RadiationSensor | drift=1060 µs, latency=569 µs, deadline_miss=false
+[12.848s] PREEMPTION: Thermal task preempts lower priority
+[12.850s] TASK_EXECUTION: ThermalSensor | drift=436 µs, latency=550 µs, deadline_miss=false
+[12.898s] PREEMPTION: Thermal task preempts lower priority
+[12.900s] TASK_EXECUTION: ThermalSensor | drift=463 µs, latency=578 µs, deadline_miss=false
+[12.903s] TASK_EXECUTION: RadiationSensor | drift=777 µs, latency=555 µs, deadline_miss=false
+[12.906s] TASK_EXECUTION: PayloadSensor | drift=1503 µs, latency=712 µs, deadline_miss=false
+[12.948s] PREEMPTION: Thermal task preempts lower priority
+[12.948s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1056 µs > 1ms threshold
+[12.951s] TASK_EXECUTION: ThermalSensor | drift=447 µs, latency=547 µs, deadline_miss=false
+[13.001s] TASK_EXECUTION: ThermalSensor | drift=283 µs, latency=574 µs, deadline_miss=false
+[13.004s] TASK_EXECUTION: RadiationSensor | drift=619 µs, latency=954 µs, deadline_miss=false
+[13.049s] PREEMPTION: Thermal task preempts lower priority
+[13.051s] TASK_EXECUTION: ThermalSensor | drift=329 µs, latency=590 µs, deadline_miss=false
+[13.099s] PREEMPTION: Thermal task preempts lower priority
+[13.102s] TASK_EXECUTION: ThermalSensor | drift=366 µs, latency=424 µs, deadline_miss=false
+[13.104s] TASK_EXECUTION: RadiationSensor | drift=927 µs, latency=546 µs, deadline_miss=false
+[13.108s] TASK_EXECUTION: PayloadSensor | drift=1837 µs, latency=489 µs, deadline_miss=false
+[13.150s] PREEMPTION: Thermal task preempts lower priority
+[13.150s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1474 µs > 1ms threshold
+[13.152s] TASK_EXECUTION: ThermalSensor | drift=363 µs, latency=596 µs, deadline_miss=false
+[13.200s] PREEMPTION: Thermal task preempts lower priority
+[13.202s] TASK_EXECUTION: ThermalSensor | drift=552 µs, latency=559 µs, deadline_miss=false
+[13.205s] TASK_EXECUTION: RadiationSensor | drift=491 µs, latency=575 µs, deadline_miss=false
+[13.250s] PREEMPTION: Thermal task preempts lower priority
+[13.252s] TASK_EXECUTION: ThermalSensor | drift=331 µs, latency=614 µs, deadline_miss=false
+[13.302s] TASK_EXECUTION: ThermalSensor | drift=114 µs, latency=542 µs, deadline_miss=false
+[13.307s] TASK_EXECUTION: RadiationSensor | drift=35 µs, latency=451 µs, deadline_miss=false
+[13.311s] TASK_EXECUTION: PayloadSensor | drift=2568 µs, latency=704 µs, deadline_miss=false
+[13.351s] PREEMPTION: Thermal task preempts lower priority
+[13.351s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1995 µs > 1ms threshold
+[13.353s] TASK_EXECUTION: ThermalSensor | drift=573 µs, latency=575 µs, deadline_miss=false
+[13.401s] PREEMPTION: Thermal task preempts lower priority
+[13.404s] TASK_EXECUTION: ThermalSensor | drift=397 µs, latency=594 µs, deadline_miss=false
+[13.406s] TASK_EXECUTION: RadiationSensor | drift=1257 µs, latency=552 µs, deadline_miss=false
+[13.451s] PREEMPTION: Thermal task preempts lower priority
+[13.451s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1159 µs > 1ms threshold
+[13.453s] TASK_EXECUTION: ThermalSensor | drift=98 µs, latency=564 µs, deadline_miss=false
+[13.502s] PREEMPTION: Thermal task preempts lower priority
+[13.504s] TASK_EXECUTION: ThermalSensor | drift=477 µs, latency=295 µs, deadline_miss=false
+[13.507s] TASK_EXECUTION: RadiationSensor | drift=609 µs, latency=564 µs, deadline_miss=false
+[13.511s] TASK_EXECUTION: PayloadSensor | drift=101 µs, latency=596 µs, deadline_miss=false
+[13.552s] PREEMPTION: Thermal task preempts lower priority
+[13.554s] TASK_EXECUTION: ThermalSensor | drift=157 µs, latency=563 µs, deadline_miss=false
+[13.604s] TASK_EXECUTION: ThermalSensor | drift=440 µs, latency=563 µs, deadline_miss=false
+[13.607s] TASK_EXECUTION: RadiationSensor | drift=278 µs, latency=541 µs, deadline_miss=false
+[13.652s] PREEMPTION: Thermal task preempts lower priority
+[13.654s] TASK_EXECUTION: ThermalSensor | drift=202 µs, latency=551 µs, deadline_miss=false
+[13.703s] PREEMPTION: Thermal task preempts lower priority
+[13.705s] TASK_EXECUTION: ThermalSensor | drift=202 µs, latency=560 µs, deadline_miss=false
+[13.708s] TASK_EXECUTION: RadiationSensor | drift=867 µs, latency=535 µs, deadline_miss=false
+[13.712s] TASK_EXECUTION: PayloadSensor | drift=863 µs, latency=550 µs, deadline_miss=false
+[13.753s] PREEMPTION: Thermal task preempts lower priority
+[13.756s] TASK_EXECUTION: ThermalSensor | drift=926 µs, latency=514 µs, deadline_miss=false
+[13.804s] PREEMPTION: Thermal task preempts lower priority
+[13.806s] TASK_EXECUTION: ThermalSensor | drift=408 µs, latency=575 µs, deadline_miss=false
+[13.809s] TASK_EXECUTION: RadiationSensor | drift=1138 µs, latency=576 µs, deadline_miss=false
+[13.854s] PREEMPTION: Thermal task preempts lower priority
+[13.855s] TASK_EXECUTION: ThermalSensor | drift=236 µs, latency=542 µs, deadline_miss=false
+[13.906s] TASK_EXECUTION: ThermalSensor | drift=40 µs, latency=533 µs, deadline_miss=false
+[13.910s] TASK_EXECUTION: RadiationSensor | drift=279 µs, latency=561 µs, deadline_miss=false
+[13.913s] TASK_EXECUTION: PayloadSensor | drift=1644 µs, latency=572 µs, deadline_miss=false
+[13.954s] PREEMPTION: Thermal task preempts lower priority
+[13.954s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1110 µs > 1ms threshold
+[13.957s] TASK_EXECUTION: ThermalSensor | drift=534 µs, latency=594 µs, deadline_miss=false
+[14.005s] PREEMPTION: Thermal task preempts lower priority
+[14.007s] TASK_EXECUTION: ThermalSensor | drift=480 µs, latency=583 µs, deadline_miss=false
+[14.010s] TASK_EXECUTION: RadiationSensor | drift=844 µs, latency=588 µs, deadline_miss=false
+[14.055s] PREEMPTION: Thermal task preempts lower priority
+[14.057s] TASK_EXECUTION: ThermalSensor | drift=255 µs, latency=609 µs, deadline_miss=false
+[14.105s] PREEMPTION: Thermal task preempts lower priority
+[14.108s] TASK_EXECUTION: ThermalSensor | drift=568 µs, latency=562 µs, deadline_miss=false
+[14.111s] TASK_EXECUTION: RadiationSensor | drift=66 µs, latency=575 µs, deadline_miss=false
+[14.115s] TASK_EXECUTION: PayloadSensor | drift=1217 µs, latency=598 µs, deadline_miss=false
+[14.156s] PREEMPTION: Thermal task preempts lower priority
+[14.156s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1032 µs > 1ms threshold
+[14.158s] TASK_EXECUTION: ThermalSensor | drift=185 µs, latency=567 µs, deadline_miss=false
+[14.208s] TASK_EXECUTION: ThermalSensor | drift=528 µs, latency=568 µs, deadline_miss=false
+[14.211s] TASK_EXECUTION: RadiationSensor | drift=333 µs, latency=971 µs, deadline_miss=false
+[14.256s] PREEMPTION: Thermal task preempts lower priority
+[14.259s] TASK_EXECUTION: ThermalSensor | drift=220 µs, latency=635 µs, deadline_miss=false
+[14.306s] PREEMPTION: Thermal task preempts lower priority
+[14.308s] TASK_EXECUTION: ThermalSensor | drift=90 µs, latency=313 µs, deadline_miss=false
+[14.311s] TASK_EXECUTION: RadiationSensor | drift=674 µs, latency=421 µs, deadline_miss=false
+[14.315s] TASK_EXECUTION: PayloadSensor | drift=220 µs, latency=598 µs, deadline_miss=false
+[14.357s] PREEMPTION: Thermal task preempts lower priority
+[14.359s] TASK_EXECUTION: ThermalSensor | drift=540 µs, latency=562 µs, deadline_miss=false
+[14.407s] PREEMPTION: Thermal task preempts lower priority
+[14.409s] TASK_EXECUTION: ThermalSensor | drift=271 µs, latency=560 µs, deadline_miss=false
+[14.412s] TASK_EXECUTION: RadiationSensor | drift=748 µs, latency=548 µs, deadline_miss=false
+[14.457s] PREEMPTION: Thermal task preempts lower priority
+[14.459s] TASK_EXECUTION: ThermalSensor | drift=271 µs, latency=564 µs, deadline_miss=false
+[14.509s] TASK_EXECUTION: ThermalSensor | drift=207 µs, latency=563 µs, deadline_miss=false
+[14.512s] TASK_EXECUTION: RadiationSensor | drift=280 µs, latency=563 µs, deadline_miss=false
+[14.516s] TASK_EXECUTION: PayloadSensor | drift=1332 µs, latency=793 µs, deadline_miss=false
+[14.558s] PREEMPTION: Thermal task preempts lower priority
+[14.560s] TASK_EXECUTION: ThermalSensor | drift=493 µs, latency=591 µs, deadline_miss=false
+[14.608s] PREEMPTION: Thermal task preempts lower priority
+[14.611s] TASK_EXECUTION: ThermalSensor | drift=235 µs, latency=718 µs, deadline_miss=false
+[14.614s] TASK_EXECUTION: RadiationSensor | drift=1171 µs, latency=590 µs, deadline_miss=false
+[14.612s] DEGRADED_MODE: ENABLED
+[14.658s] PREEMPTION: Thermal task preempts lower priority
+[14.661s] TASK_EXECUTION: ThermalSensor | drift=467 µs, latency=546 µs, deadline_miss=false
+[14.658s] DEGRADED_MODE: ENABLED
+[14.709s] PREEMPTION: Thermal task preempts lower priority
+[14.711s] TASK_EXECUTION: ThermalSensor | drift=252 µs, latency=546 µs, deadline_miss=false
+[14.709s] DEGRADED_MODE: ENABLED
+[14.714s] TASK_EXECUTION: RadiationSensor | drift=537 µs, latency=545 µs, deadline_miss=false
+[14.712s] DEGRADED_MODE: ENABLED
+[14.718s] TASK_EXECUTION: PayloadSensor | drift=1624 µs, latency=677 µs, deadline_miss=false
+[14.715s] DEGRADED_MODE: ENABLED
+[14.759s] PREEMPTION: Thermal task preempts lower priority
+[14.759s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1347 µs > 1ms threshold
+[14.761s] TASK_EXECUTION: ThermalSensor | drift=277 µs, latency=558 µs, deadline_miss=false
+[14.759s] DEGRADED_MODE: ENABLED
+[14.811s] TASK_EXECUTION: ThermalSensor | drift=401 µs, latency=265 µs, deadline_miss=false
+[14.809s] DEGRADED_MODE: ENABLED
+[14.814s] TASK_EXECUTION: RadiationSensor | drift=168 µs, latency=584 µs, deadline_miss=false
+[14.813s] DEGRADED_MODE: ENABLED
+[14.860s] PREEMPTION: Thermal task preempts lower priority
+[14.862s] TASK_EXECUTION: ThermalSensor | drift=605 µs, latency=604 µs, deadline_miss=false
+[14.860s] DEGRADED_MODE: ENABLED
+[14.910s] PREEMPTION: Thermal task preempts lower priority
+[14.912s] TASK_EXECUTION: ThermalSensor | drift=319 µs, latency=370 µs, deadline_miss=false
+[14.910s] DEGRADED_MODE: ENABLED
+[14.915s] TASK_EXECUTION: RadiationSensor | drift=458 µs, latency=473 µs, deadline_miss=false
+[14.913s] DEGRADED_MODE: ENABLED
+[14.918s] TASK_EXECUTION: PayloadSensor | drift=770 µs, latency=540 µs, deadline_miss=false
+[14.916s] DEGRADED_MODE: ENABLED
+[14.961s] PREEMPTION: Thermal task preempts lower priority
+[14.963s] TASK_EXECUTION: ThermalSensor | drift=725 µs, latency=515 µs, deadline_miss=false
+[14.961s] DEGRADED_MODE: ENABLED
+[15.000s] DOWNLINK: VISIBILITY_WINDOW_OPENED
+[15.000s] DOWNLINK: PACKET_PREPARED: 173 samples, 1730 bytes
+[15.000s] DOWNLINK: PACKET_TRANSMITTED: latency=0 µs
+[15.011s] PREEMPTION: Thermal task preempts lower priority
+[15.013s] TASK_EXECUTION: ThermalSensor | drift=420 µs, latency=541 µs, deadline_miss=false
+[15.016s] TASK_EXECUTION: RadiationSensor | drift=1182 µs, latency=541 µs, deadline_miss=false
+[15.061s] PREEMPTION: Thermal task preempts lower priority
+[15.064s] TASK_EXECUTION: ThermalSensor | drift=361 µs, latency=581 µs, deadline_miss=false
+[15.113s] TASK_EXECUTION: ThermalSensor | drift=387 µs, latency=563 µs, deadline_miss=false
+[15.117s] TASK_EXECUTION: RadiationSensor | drift=294 µs, latency=1127 µs, deadline_miss=false
+[15.120s] TASK_EXECUTION: PayloadSensor | drift=1546 µs, latency=544 µs, deadline_miss=false
+[15.162s] PREEMPTION: Thermal task preempts lower priority
+[15.162s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1044 µs > 1ms threshold
+[15.164s] TASK_EXECUTION: ThermalSensor | drift=502 µs, latency=545 µs, deadline_miss=false
+[15.212s] PREEMPTION: Thermal task preempts lower priority
+[15.215s] TASK_EXECUTION: ThermalSensor | drift=311 µs, latency=709 µs, deadline_miss=false
+[15.218s] TASK_EXECUTION: RadiationSensor | drift=1730 µs, latency=598 µs, deadline_miss=false
+[15.263s] PREEMPTION: Thermal task preempts lower priority
+[15.263s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1404 µs > 1ms threshold
+[15.265s] TASK_EXECUTION: ThermalSensor | drift=326 µs, latency=543 µs, deadline_miss=false
+[15.313s] PREEMPTION: Thermal task preempts lower priority
+[15.315s] TASK_EXECUTION: ThermalSensor | drift=853 µs, latency=786 µs, deadline_miss=false
+[15.320s] TASK_EXECUTION: RadiationSensor | drift=1705 µs, latency=561 µs, deadline_miss=false
+[15.323s] TASK_EXECUTION: PayloadSensor | drift=3497 µs, latency=562 µs, deadline_miss=false
+[15.364s] PREEMPTION: Thermal task preempts lower priority
+[15.364s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2630 µs > 1ms threshold
+[15.366s] TASK_EXECUTION: ThermalSensor | drift=867 µs, latency=578 µs, deadline_miss=false
+[15.417s] TASK_EXECUTION: ThermalSensor | drift=411 µs, latency=532 µs, deadline_miss=false
+[15.421s] TASK_EXECUTION: RadiationSensor | drift=310 µs, latency=599 µs, deadline_miss=false
+[15.465s] PREEMPTION: Thermal task preempts lower priority
+[15.467s] TASK_EXECUTION: ThermalSensor | drift=382 µs, latency=549 µs, deadline_miss=false
+[15.515s] PREEMPTION: Thermal task preempts lower priority
+[15.517s] TASK_EXECUTION: ThermalSensor | drift=320 µs, latency=525 µs, deadline_miss=false
+[15.520s] TASK_EXECUTION: RadiationSensor | drift=276 µs, latency=555 µs, deadline_miss=false
+[15.524s] TASK_EXECUTION: PayloadSensor | drift=628 µs, latency=530 µs, deadline_miss=false
+[15.565s] PREEMPTION: Thermal task preempts lower priority
+[15.568s] TASK_EXECUTION: ThermalSensor | drift=150 µs, latency=557 µs, deadline_miss=false
+[15.615s] PREEMPTION: Thermal task preempts lower priority
+[15.617s] TASK_EXECUTION: ThermalSensor | drift=68 µs, latency=531 µs, deadline_miss=false
+[15.622s] TASK_EXECUTION: RadiationSensor | drift=487 µs, latency=554 µs, deadline_miss=false
+[15.665s] PREEMPTION: Thermal task preempts lower priority
+[15.672s] TASK_EXECUTION: ThermalSensor | drift=344 µs, latency=1075 µs, deadline_miss=false
+[15.718s] TASK_EXECUTION: ThermalSensor | drift=263 µs, latency=558 µs, deadline_miss=false
+[15.721s] TASK_EXECUTION: RadiationSensor | drift=490 µs, latency=563 µs, deadline_miss=false
+[15.724s] TASK_EXECUTION: PayloadSensor | drift=751 µs, latency=526 µs, deadline_miss=false
+[15.766s] PREEMPTION: Thermal task preempts lower priority
+[15.768s] TASK_EXECUTION: ThermalSensor | drift=298 µs, latency=557 µs, deadline_miss=false
+[15.816s] PREEMPTION: Thermal task preempts lower priority
+[15.819s] TASK_EXECUTION: ThermalSensor | drift=461 µs, latency=699 µs, deadline_miss=false
+[15.821s] TASK_EXECUTION: RadiationSensor | drift=257 µs, latency=559 µs, deadline_miss=false
+[15.867s] PREEMPTION: Thermal task preempts lower priority
+[15.869s] TASK_EXECUTION: ThermalSensor | drift=505 µs, latency=549 µs, deadline_miss=false
+[15.917s] PREEMPTION: Thermal task preempts lower priority
+[15.920s] TASK_EXECUTION: ThermalSensor | drift=593 µs, latency=565 µs, deadline_miss=false
+[15.923s] TASK_EXECUTION: RadiationSensor | drift=943 µs, latency=556 µs, deadline_miss=false
+[15.927s] TASK_EXECUTION: PayloadSensor | drift=1590 µs, latency=563 µs, deadline_miss=false
+[15.968s] PREEMPTION: Thermal task preempts lower priority
+[15.968s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1084 µs > 1ms threshold
+[15.970s] TASK_EXECUTION: ThermalSensor | drift=506 µs, latency=737 µs, deadline_miss=false
+[16.021s] TASK_EXECUTION: ThermalSensor | drift=146 µs, latency=1144 µs, deadline_miss=false
+[16.023s] TASK_EXECUTION: RadiationSensor | drift=1138 µs, latency=584 µs, deadline_miss=false
+[16.068s] PREEMPTION: Thermal task preempts lower priority
+[16.070s] TASK_EXECUTION: ThermalSensor | drift=264 µs, latency=553 µs, deadline_miss=false
+[16.119s] PREEMPTION: Thermal task preempts lower priority
+[16.122s] TASK_EXECUTION: ThermalSensor | drift=517 µs, latency=1553 µs, deadline_miss=false
+[16.127s] TASK_EXECUTION: RadiationSensor | drift=3186 µs, latency=1053 µs, deadline_miss=false
+[16.130s] TASK_EXECUTION: PayloadSensor | drift=4443 µs, latency=590 µs, deadline_miss=false
+[16.169s] PREEMPTION: Thermal task preempts lower priority
+[16.169s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 4001 µs > 1ms threshold
+[16.171s] TASK_EXECUTION: ThermalSensor | drift=442 µs, latency=552 µs, deadline_miss=false
+[16.219s] PREEMPTION: Thermal task preempts lower priority
+[16.221s] TASK_EXECUTION: ThermalSensor | drift=146 µs, latency=569 µs, deadline_miss=false
+[16.227s] TASK_EXECUTION: RadiationSensor | drift=322 µs, latency=578 µs, deadline_miss=false
+[16.270s] PREEMPTION: Thermal task preempts lower priority
+[16.272s] TASK_EXECUTION: ThermalSensor | drift=545 µs, latency=588 µs, deadline_miss=false
+[16.322s] TASK_EXECUTION: ThermalSensor | drift=275 µs, latency=553 µs, deadline_miss=false
+[16.327s] TASK_EXECUTION: RadiationSensor | drift=456 µs, latency=567 µs, deadline_miss=false
+[16.331s] TASK_EXECUTION: PayloadSensor | drift=292 µs, latency=589 µs, deadline_miss=false
+[16.370s] PREEMPTION: Thermal task preempts lower priority
+[16.372s] TASK_EXECUTION: ThermalSensor | drift=244 µs, latency=596 µs, deadline_miss=false
+[16.420s] PREEMPTION: Thermal task preempts lower priority
+[16.423s] TASK_EXECUTION: ThermalSensor | drift=307 µs, latency=672 µs, deadline_miss=false
+[16.428s] TASK_EXECUTION: RadiationSensor | drift=251 µs, latency=592 µs, deadline_miss=false
+[16.470s] PREEMPTION: Thermal task preempts lower priority
+[16.473s] TASK_EXECUTION: ThermalSensor | drift=59 µs, latency=563 µs, deadline_miss=false
+[16.521s] PREEMPTION: Thermal task preempts lower priority
+[16.523s] TASK_EXECUTION: ThermalSensor | drift=413 µs, latency=583 µs, deadline_miss=false
+[16.528s] TASK_EXECUTION: RadiationSensor | drift=51 µs, latency=528 µs, deadline_miss=false
+[16.532s] TASK_EXECUTION: PayloadSensor | drift=206 µs, latency=604 µs, deadline_miss=false
+[16.571s] PREEMPTION: Thermal task preempts lower priority
+[16.573s] TASK_EXECUTION: ThermalSensor | drift=296 µs, latency=619 µs, deadline_miss=false
+[16.623s] TASK_EXECUTION: ThermalSensor | drift=163 µs, latency=596 µs, deadline_miss=false
+[16.628s] TASK_EXECUTION: RadiationSensor | drift=172 µs, latency=468 µs, deadline_miss=false
+[16.671s] PREEMPTION: Thermal task preempts lower priority
+[16.674s] TASK_EXECUTION: ThermalSensor | drift=204 µs, latency=595 µs, deadline_miss=false
+[16.721s] PREEMPTION: Thermal task preempts lower priority
+[16.724s] TASK_EXECUTION: ThermalSensor | drift=226 µs, latency=595 µs, deadline_miss=false
+[16.728s] TASK_EXECUTION: RadiationSensor | drift=238 µs, latency=588 µs, deadline_miss=false
+[16.733s] TASK_EXECUTION: PayloadSensor | drift=509 µs, latency=612 µs, deadline_miss=false
+[16.772s] PREEMPTION: Thermal task preempts lower priority
+[16.774s] TASK_EXECUTION: ThermalSensor | drift=174 µs, latency=553 µs, deadline_miss=false
+[16.822s] PREEMPTION: Thermal task preempts lower priority
+[16.825s] TASK_EXECUTION: ThermalSensor | drift=470 µs, latency=1220 µs, deadline_miss=false
+[16.828s] TASK_EXECUTION: RadiationSensor | drift=205 µs, latency=553 µs, deadline_miss=false
+[16.872s] PREEMPTION: Thermal task preempts lower priority
+[16.874s] TASK_EXECUTION: ThermalSensor | drift=92 µs, latency=517 µs, deadline_miss=false
+[16.925s] TASK_EXECUTION: ThermalSensor | drift=272 µs, latency=604 µs, deadline_miss=false
+[16.928s] TASK_EXECUTION: RadiationSensor | drift=95 µs, latency=594 µs, deadline_miss=false
+[16.933s] TASK_EXECUTION: PayloadSensor | drift=356 µs, latency=619 µs, deadline_miss=false
+[16.973s] PREEMPTION: Thermal task preempts lower priority
+[16.975s] TASK_EXECUTION: ThermalSensor | drift=362 µs, latency=592 µs, deadline_miss=false
+[17.023s] PREEMPTION: Thermal task preempts lower priority
+[17.027s] TASK_EXECUTION: ThermalSensor | drift=458 µs, latency=579 µs, deadline_miss=false
+[17.030s] TASK_EXECUTION: RadiationSensor | drift=1098 µs, latency=577 µs, deadline_miss=false
+[17.073s] PREEMPTION: Thermal task preempts lower priority
+[17.075s] TASK_EXECUTION: ThermalSensor | drift=127 µs, latency=560 µs, deadline_miss=false
+[17.123s] PREEMPTION: Thermal task preempts lower priority
+[17.126s] TASK_EXECUTION: ThermalSensor | drift=101 µs, latency=563 µs, deadline_miss=false
+[17.130s] TASK_EXECUTION: RadiationSensor | drift=447 µs, latency=554 µs, deadline_miss=false
+[17.134s] TASK_EXECUTION: PayloadSensor | drift=1438 µs, latency=535 µs, deadline_miss=false
+[17.173s] PREEMPTION: Thermal task preempts lower priority
+[17.173s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1320 µs > 1ms threshold
+[17.176s] TASK_EXECUTION: ThermalSensor | drift=118 µs, latency=892 µs, deadline_miss=false
+[17.226s] TASK_EXECUTION: ThermalSensor | drift=227 µs, latency=535 µs, deadline_miss=false
+[17.230s] TASK_EXECUTION: RadiationSensor | drift=35 µs, latency=532 µs, deadline_miss=false
+[17.274s] PREEMPTION: Thermal task preempts lower priority
+[17.276s] TASK_EXECUTION: ThermalSensor | drift=466 µs, latency=553 µs, deadline_miss=false
+[17.324s] PREEMPTION: Thermal task preempts lower priority
+[17.326s] TASK_EXECUTION: ThermalSensor | drift=163 µs, latency=541 µs, deadline_miss=false
+[17.330s] TASK_EXECUTION: RadiationSensor | drift=60 µs, latency=555 µs, deadline_miss=false
+[17.334s] TASK_EXECUTION: PayloadSensor | drift=102 µs, latency=570 µs, deadline_miss=false
+[17.374s] PREEMPTION: Thermal task preempts lower priority
+[17.377s] TASK_EXECUTION: ThermalSensor | drift=479 µs, latency=556 µs, deadline_miss=false
+[17.424s] PREEMPTION: Thermal task preempts lower priority
+[17.427s] TASK_EXECUTION: ThermalSensor | drift=71 µs, latency=569 µs, deadline_miss=false
+[17.430s] TASK_EXECUTION: RadiationSensor | drift=356 µs, latency=547 µs, deadline_miss=false
+[17.474s] PREEMPTION: Thermal task preempts lower priority
+[17.477s] TASK_EXECUTION: ThermalSensor | drift=14 µs, latency=545 µs, deadline_miss=false
+[17.527s] TASK_EXECUTION: ThermalSensor | drift=328 µs, latency=597 µs, deadline_miss=false
+[17.530s] TASK_EXECUTION: RadiationSensor | drift=43 µs, latency=549 µs, deadline_miss=false
+[17.534s] TASK_EXECUTION: PayloadSensor | drift=304 µs, latency=591 µs, deadline_miss=false
+[17.575s] PREEMPTION: Thermal task preempts lower priority
+[17.577s] TASK_EXECUTION: ThermalSensor | drift=269 µs, latency=591 µs, deadline_miss=false
+[17.625s] PREEMPTION: Thermal task preempts lower priority
+[17.628s] TASK_EXECUTION: ThermalSensor | drift=463 µs, latency=580 µs, deadline_miss=false
+[17.631s] TASK_EXECUTION: RadiationSensor | drift=180 µs, latency=544 µs, deadline_miss=false
+[17.676s] PREEMPTION: Thermal task preempts lower priority
+[17.678s] TASK_EXECUTION: ThermalSensor | drift=280 µs, latency=1064 µs, deadline_miss=false
+[17.726s] PREEMPTION: Thermal task preempts lower priority
+[17.728s] TASK_EXECUTION: ThermalSensor | drift=371 µs, latency=554 µs, deadline_miss=false
+[17.731s] TASK_EXECUTION: RadiationSensor | drift=269 µs, latency=552 µs, deadline_miss=false
+[17.735s] TASK_EXECUTION: PayloadSensor | drift=481 µs, latency=547 µs, deadline_miss=false
+[17.776s] PREEMPTION: Thermal task preempts lower priority
+[17.778s] TASK_EXECUTION: ThermalSensor | drift=63 µs, latency=581 µs, deadline_miss=false
+[17.828s] TASK_EXECUTION: ThermalSensor | drift=411 µs, latency=534 µs, deadline_miss=false
+[17.831s] TASK_EXECUTION: RadiationSensor | drift=485 µs, latency=590 µs, deadline_miss=false
+[17.877s] PREEMPTION: Thermal task preempts lower priority
+[17.879s] TASK_EXECUTION: ThermalSensor | drift=301 µs, latency=683 µs, deadline_miss=false
+[17.927s] PREEMPTION: Thermal task preempts lower priority
+[17.929s] TASK_EXECUTION: ThermalSensor | drift=489 µs, latency=591 µs, deadline_miss=false
+[17.932s] TASK_EXECUTION: RadiationSensor | drift=632 µs, latency=545 µs, deadline_miss=false
+[17.936s] TASK_EXECUTION: PayloadSensor | drift=1128 µs, latency=580 µs, deadline_miss=false
+[17.977s] PREEMPTION: Thermal task preempts lower priority
+[17.979s] TASK_EXECUTION: ThermalSensor | drift=158 µs, latency=588 µs, deadline_miss=false
+[18.027s] PREEMPTION: Thermal task preempts lower priority
+[18.030s] TASK_EXECUTION: ThermalSensor | drift=105 µs, latency=698 µs, deadline_miss=false
+[18.032s] TASK_EXECUTION: RadiationSensor | drift=332 µs, latency=544 µs, deadline_miss=false
+[18.077s] PREEMPTION: Thermal task preempts lower priority
+[18.079s] TASK_EXECUTION: ThermalSensor | drift=202 µs, latency=560 µs, deadline_miss=false
+[18.129s] TASK_EXECUTION: ThermalSensor | drift=55 µs, latency=593 µs, deadline_miss=false
+[18.133s] TASK_EXECUTION: RadiationSensor | drift=109 µs, latency=620 µs, deadline_miss=false
+[18.136s] TASK_EXECUTION: PayloadSensor | drift=772 µs, latency=523 µs, deadline_miss=false
+[18.178s] PREEMPTION: Thermal task preempts lower priority
+[18.180s] TASK_EXECUTION: ThermalSensor | drift=534 µs, latency=555 µs, deadline_miss=false
+[18.228s] PREEMPTION: Thermal task preempts lower priority
+[18.231s] TASK_EXECUTION: ThermalSensor | drift=568 µs, latency=594 µs, deadline_miss=false
+[18.233s] TASK_EXECUTION: RadiationSensor | drift=990 µs, latency=589 µs, deadline_miss=false
+[18.279s] PREEMPTION: Thermal task preempts lower priority
+[18.281s] TASK_EXECUTION: ThermalSensor | drift=453 µs, latency=556 µs, deadline_miss=false
+[18.329s] PREEMPTION: Thermal task preempts lower priority
+[18.331s] TASK_EXECUTION: ThermalSensor | drift=313 µs, latency=596 µs, deadline_miss=false
+[18.335s] TASK_EXECUTION: RadiationSensor | drift=688 µs, latency=628 µs, deadline_miss=false
+[18.339s] TASK_EXECUTION: PayloadSensor | drift=2185 µs, latency=593 µs, deadline_miss=false
+[18.379s] PREEMPTION: Thermal task preempts lower priority
+[18.379s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2024 µs > 1ms threshold
+[18.382s] TASK_EXECUTION: ThermalSensor | drift=161 µs, latency=598 µs, deadline_miss=false
+[18.432s] TASK_EXECUTION: ThermalSensor | drift=297 µs, latency=825 µs, deadline_miss=false
+[18.434s] TASK_EXECUTION: RadiationSensor | drift=167 µs, latency=596 µs, deadline_miss=false
+[18.480s] PREEMPTION: Thermal task preempts lower priority
+[18.482s] TASK_EXECUTION: ThermalSensor | drift=390 µs, latency=560 µs, deadline_miss=false
+[18.530s] PREEMPTION: Thermal task preempts lower priority
+[18.532s] TASK_EXECUTION: ThermalSensor | drift=563 µs, latency=564 µs, deadline_miss=false
+[18.536s] TASK_EXECUTION: RadiationSensor | drift=955 µs, latency=1381 µs, deadline_miss=false
+[18.540s] TASK_EXECUTION: PayloadSensor | drift=906 µs, latency=595 µs, deadline_miss=false
+[18.580s] PREEMPTION: Thermal task preempts lower priority
+[18.585s] TASK_EXECUTION: ThermalSensor | drift=156 µs, latency=2454 µs, deadline_miss=false
+[18.631s] PREEMPTION: Thermal task preempts lower priority
+[18.633s] TASK_EXECUTION: ThermalSensor | drift=255 µs, latency=571 µs, deadline_miss=false
+[18.636s] TASK_EXECUTION: RadiationSensor | drift=281 µs, latency=575 µs, deadline_miss=false
+[18.681s] PREEMPTION: Thermal task preempts lower priority
+[18.683s] TASK_EXECUTION: ThermalSensor | drift=159 µs, latency=596 µs, deadline_miss=false
+[18.733s] TASK_EXECUTION: ThermalSensor | drift=45 µs, latency=606 µs, deadline_miss=false
+[18.736s] TASK_EXECUTION: RadiationSensor | drift=338 µs, latency=595 µs, deadline_miss=false
+[18.740s] TASK_EXECUTION: PayloadSensor | drift=726 µs, latency=615 µs, deadline_miss=false
+[18.781s] PREEMPTION: Thermal task preempts lower priority
+[18.786s] TASK_EXECUTION: ThermalSensor | drift=103 µs, latency=3255 µs, deadline_miss=false
+[18.831s] PREEMPTION: Thermal task preempts lower priority
+[18.834s] TASK_EXECUTION: ThermalSensor | drift=464 µs, latency=603 µs, deadline_miss=false
+[18.836s] TASK_EXECUTION: RadiationSensor | drift=488 µs, latency=550 µs, deadline_miss=false
+[18.882s] PREEMPTION: Thermal task preempts lower priority
+[18.884s] TASK_EXECUTION: ThermalSensor | drift=510 µs, latency=604 µs, deadline_miss=false
+[18.932s] PREEMPTION: Thermal task preempts lower priority
+[18.935s] TASK_EXECUTION: ThermalSensor | drift=441 µs, latency=615 µs, deadline_miss=false
+[18.938s] TASK_EXECUTION: RadiationSensor | drift=980 µs, latency=959 µs, deadline_miss=false
+[18.941s] TASK_EXECUTION: PayloadSensor | drift=965 µs, latency=577 µs, deadline_miss=false
+[18.982s] PREEMPTION: Thermal task preempts lower priority
+[18.985s] TASK_EXECUTION: ThermalSensor | drift=148 µs, latency=573 µs, deadline_miss=false
+[19.034s] TASK_EXECUTION: ThermalSensor | drift=131 µs, latency=880 µs, deadline_miss=false
+[19.038s] TASK_EXECUTION: RadiationSensor | drift=304 µs, latency=575 µs, deadline_miss=false
+[19.083s] PREEMPTION: Thermal task preempts lower priority
+[19.085s] TASK_EXECUTION: ThermalSensor | drift=249 µs, latency=559 µs, deadline_miss=false
+[19.133s] PREEMPTION: Thermal task preempts lower priority
+[19.135s] TASK_EXECUTION: ThermalSensor | drift=465 µs, latency=608 µs, deadline_miss=false
+[19.137s] TASK_EXECUTION: RadiationSensor | drift=86 µs, latency=370 µs, deadline_miss=false
+[19.141s] TASK_EXECUTION: PayloadSensor | drift=474 µs, latency=665 µs, deadline_miss=false
+[19.183s] PREEMPTION: Thermal task preempts lower priority
+[19.185s] TASK_EXECUTION: ThermalSensor | drift=370 µs, latency=528 µs, deadline_miss=false
+[19.233s] PREEMPTION: Thermal task preempts lower priority
+[19.236s] TASK_EXECUTION: ThermalSensor | drift=65 µs, latency=895 µs, deadline_miss=false
+[19.239s] TASK_EXECUTION: RadiationSensor | drift=880 µs, latency=569 µs, deadline_miss=false
+[19.284s] PREEMPTION: Thermal task preempts lower priority
+[19.286s] TASK_EXECUTION: ThermalSensor | drift=535 µs, latency=561 µs, deadline_miss=false
+[19.336s] TASK_EXECUTION: ThermalSensor | drift=489 µs, latency=531 µs, deadline_miss=false
+[19.339s] TASK_EXECUTION: RadiationSensor | drift=671 µs, latency=559 µs, deadline_miss=false
+[19.343s] TASK_EXECUTION: PayloadSensor | drift=1540 µs, latency=574 µs, deadline_miss=false
+[19.384s] PREEMPTION: Thermal task preempts lower priority
+[19.384s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1421 µs > 1ms threshold
+[19.386s] TASK_EXECUTION: ThermalSensor | drift=119 µs, latency=811 µs, deadline_miss=false
+[19.435s] PREEMPTION: Thermal task preempts lower priority
+[19.436s] TASK_EXECUTION: ThermalSensor | drift=418 µs, latency=421 µs, deadline_miss=false
+[19.439s] TASK_EXECUTION: RadiationSensor | drift=194 µs, latency=552 µs, deadline_miss=false
+[19.485s] PREEMPTION: Thermal task preempts lower priority
+[19.488s] TASK_EXECUTION: ThermalSensor | drift=509 µs, latency=579 µs, deadline_miss=false
+[19.535s] PREEMPTION: Thermal task preempts lower priority
+[19.537s] TASK_EXECUTION: ThermalSensor | drift=219 µs, latency=563 µs, deadline_miss=false
+[19.540s] TASK_EXECUTION: RadiationSensor | drift=366 µs, latency=628 µs, deadline_miss=false
+[19.544s] TASK_EXECUTION: PayloadSensor | drift=348 µs, latency=577 µs, deadline_miss=false
+[19.585s] PREEMPTION: Thermal task preempts lower priority
+[19.588s] TASK_EXECUTION: ThermalSensor | drift=109 µs, latency=611 µs, deadline_miss=false
+[19.585s] DEGRADED_MODE: ENABLED
+[19.637s] TASK_EXECUTION: ThermalSensor | drift=252 µs, latency=584 µs, deadline_miss=false
+[19.636s] DEGRADED_MODE: ENABLED
+[19.640s] TASK_EXECUTION: RadiationSensor | drift=302 µs, latency=539 µs, deadline_miss=false
+[19.638s] DEGRADED_MODE: ENABLED
+[19.686s] PREEMPTION: Thermal task preempts lower priority
+[19.688s] TASK_EXECUTION: ThermalSensor | drift=349 µs, latency=554 µs, deadline_miss=false
+[19.686s] DEGRADED_MODE: ENABLED
+[19.736s] PREEMPTION: Thermal task preempts lower priority
+[19.738s] TASK_EXECUTION: ThermalSensor | drift=451 µs, latency=598 µs, deadline_miss=false
+[19.736s] DEGRADED_MODE: ENABLED
+[19.741s] TASK_EXECUTION: RadiationSensor | drift=959 µs, latency=582 µs, deadline_miss=false
+[19.739s] DEGRADED_MODE: ENABLED
+[19.745s] TASK_EXECUTION: PayloadSensor | drift=1141 µs, latency=599 µs, deadline_miss=false
+[19.742s] DEGRADED_MODE: ENABLED
+[19.787s] PREEMPTION: Thermal task preempts lower priority
+[19.789s] TASK_EXECUTION: ThermalSensor | drift=371 µs, latency=563 µs, deadline_miss=false
+[19.787s] DEGRADED_MODE: ENABLED
+[19.837s] PREEMPTION: Thermal task preempts lower priority
+[19.839s] TASK_EXECUTION: ThermalSensor | drift=441 µs, latency=590 µs, deadline_miss=false
+[19.837s] DEGRADED_MODE: ENABLED
+[19.842s] TASK_EXECUTION: RadiationSensor | drift=1071 µs, latency=559 µs, deadline_miss=false
+[19.840s] DEGRADED_MODE: ENABLED
+[19.887s] PREEMPTION: Thermal task preempts lower priority
+[19.890s] TASK_EXECUTION: ThermalSensor | drift=409 µs, latency=1286 µs, deadline_miss=false
+[19.887s] DEGRADED_MODE: ENABLED
+[19.941s] TASK_EXECUTION: ThermalSensor | drift=506 µs, latency=519 µs, deadline_miss=false
+[19.938s] DEGRADED_MODE: ENABLED
+[19.944s] TASK_EXECUTION: RadiationSensor | drift=1599 µs, latency=587 µs, deadline_miss=false
+[19.942s] DEGRADED_MODE: ENABLED
+[19.948s] TASK_EXECUTION: PayloadSensor | drift=3145 µs, latency=607 µs, deadline_miss=false
+[19.945s] DEGRADED_MODE: ENABLED
+[19.988s] PREEMPTION: Thermal task preempts lower priority
+[19.988s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2786 µs > 1ms threshold
+[19.990s] TASK_EXECUTION: ThermalSensor | drift=359 µs, latency=580 µs, deadline_miss=false
+[19.988s] DEGRADED_MODE: ENABLED
+[20.001s] DOWNLINK: VISIBILITY_WINDOW_OPENED
+[20.001s] DOWNLINK: PACKET_PREPARED: 175 samples, 1750 bytes
+[20.001s] DOWNLINK: PACKET_TRANSMITTED: latency=0 µs
+[20.039s] PREEMPTION: Thermal task preempts lower priority
+[20.041s] TASK_EXECUTION: ThermalSensor | drift=634 µs, latency=577 µs, deadline_miss=false
+[20.044s] TASK_EXECUTION: RadiationSensor | drift=134 µs, latency=556 µs, deadline_miss=false
+[20.089s] PREEMPTION: Thermal task preempts lower priority
+[20.090s] TASK_EXECUTION: ThermalSensor | drift=172 µs, latency=558 µs, deadline_miss=false
+[20.139s] PREEMPTION: Thermal task preempts lower priority
+[20.141s] TASK_EXECUTION: ThermalSensor | drift=230 µs, latency=593 µs, deadline_miss=false
+[20.144s] TASK_EXECUTION: RadiationSensor | drift=315 µs, latency=554 µs, deadline_miss=false
+[20.148s] TASK_EXECUTION: PayloadSensor | drift=537 µs, latency=601 µs, deadline_miss=false
+[20.189s] PREEMPTION: Thermal task preempts lower priority
+[20.191s] TASK_EXECUTION: ThermalSensor | drift=188 µs, latency=579 µs, deadline_miss=false
+[20.241s] TASK_EXECUTION: ThermalSensor | drift=289 µs, latency=559 µs, deadline_miss=false
+[20.244s] TASK_EXECUTION: RadiationSensor | drift=266 µs, latency=562 µs, deadline_miss=false
+[20.290s] PREEMPTION: Thermal task preempts lower priority
+[20.292s] TASK_EXECUTION: ThermalSensor | drift=652 µs, latency=556 µs, deadline_miss=false
+[20.340s] PREEMPTION: Thermal task preempts lower priority
+[20.342s] TASK_EXECUTION: ThermalSensor | drift=268 µs, latency=598 µs, deadline_miss=false
+[20.344s] TASK_EXECUTION: RadiationSensor | drift=120 µs, latency=543 µs, deadline_miss=false
+[20.348s] TASK_EXECUTION: PayloadSensor | drift=430 µs, latency=543 µs, deadline_miss=false
+[20.390s] PREEMPTION: Thermal task preempts lower priority
+[20.392s] TASK_EXECUTION: ThermalSensor | drift=281 µs, latency=504 µs, deadline_miss=false
+[20.440s] PREEMPTION: Thermal task preempts lower priority
+[20.443s] TASK_EXECUTION: ThermalSensor | drift=473 µs, latency=582 µs, deadline_miss=false
+[20.446s] TASK_EXECUTION: RadiationSensor | drift=1099 µs, latency=570 µs, deadline_miss=false
+[20.491s] PREEMPTION: Thermal task preempts lower priority
+[20.493s] TASK_EXECUTION: ThermalSensor | drift=260 µs, latency=575 µs, deadline_miss=false
+[20.543s] TASK_EXECUTION: ThermalSensor | drift=38 µs, latency=500 µs, deadline_miss=false
+[20.546s] TASK_EXECUTION: RadiationSensor | drift=506 µs, latency=578 µs, deadline_miss=false
+[20.549s] TASK_EXECUTION: PayloadSensor | drift=1106 µs, latency=557 µs, deadline_miss=false
+[20.591s] PREEMPTION: Thermal task preempts lower priority
+[20.591s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1007 µs > 1ms threshold
+[20.594s] TASK_EXECUTION: ThermalSensor | drift=99 µs, latency=1374 µs, deadline_miss=false
+[20.641s] PREEMPTION: Thermal task preempts lower priority
+[20.643s] TASK_EXECUTION: ThermalSensor | drift=208 µs, latency=598 µs, deadline_miss=false
+[20.646s] TASK_EXECUTION: RadiationSensor | drift=248 µs, latency=613 µs, deadline_miss=false
+[20.691s] PREEMPTION: Thermal task preempts lower priority
+[20.693s] TASK_EXECUTION: ThermalSensor | drift=218 µs, latency=588 µs, deadline_miss=false
+[20.742s] PREEMPTION: Thermal task preempts lower priority
+[20.743s] TASK_EXECUTION: ThermalSensor | drift=540 µs, latency=567 µs, deadline_miss=false
+[20.747s] TASK_EXECUTION: RadiationSensor | drift=276 µs, latency=581 µs, deadline_miss=false
+[20.750s] TASK_EXECUTION: PayloadSensor | drift=499 µs, latency=561 µs, deadline_miss=false
+[20.792s] PREEMPTION: Thermal task preempts lower priority
+[20.794s] TASK_EXECUTION: ThermalSensor | drift=345 µs, latency=580 µs, deadline_miss=false
+[20.844s] TASK_EXECUTION: ThermalSensor | drift=91 µs, latency=612 µs, deadline_miss=false
+[20.847s] TASK_EXECUTION: RadiationSensor | drift=260 µs, latency=575 µs, deadline_miss=false
+[20.892s] PREEMPTION: Thermal task preempts lower priority
+[20.895s] TASK_EXECUTION: ThermalSensor | drift=542 µs, latency=575 µs, deadline_miss=false
+[20.943s] PREEMPTION: Thermal task preempts lower priority
+[20.945s] TASK_EXECUTION: ThermalSensor | drift=571 µs, latency=571 µs, deadline_miss=false
+[20.948s] TASK_EXECUTION: RadiationSensor | drift=1273 µs, latency=599 µs, deadline_miss=false
+[20.952s] TASK_EXECUTION: PayloadSensor | drift=1635 µs, latency=380 µs, deadline_miss=false
+[20.994s] PREEMPTION: Thermal task preempts lower priority
+[20.996s] TASK_EXECUTION: ThermalSensor | drift=701 µs, latency=545 µs, deadline_miss=false
+[21.044s] PREEMPTION: Thermal task preempts lower priority
+[21.046s] TASK_EXECUTION: ThermalSensor | drift=556 µs, latency=561 µs, deadline_miss=false
+[21.049s] TASK_EXECUTION: RadiationSensor | drift=716 µs, latency=506 µs, deadline_miss=false
+[21.094s] PREEMPTION: Thermal task preempts lower priority
+[21.097s] TASK_EXECUTION: ThermalSensor | drift=170 µs, latency=651 µs, deadline_miss=false
+[21.147s] TASK_EXECUTION: ThermalSensor | drift=520 µs, latency=652 µs, deadline_miss=false
+[21.149s] TASK_EXECUTION: RadiationSensor | drift=531 µs, latency=543 µs, deadline_miss=false
+[21.153s] TASK_EXECUTION: PayloadSensor | drift=1059 µs, latency=585 µs, deadline_miss=false
+[21.196s] PREEMPTION: Thermal task preempts lower priority
+[21.198s] TASK_EXECUTION: ThermalSensor | drift=1170 µs, latency=1117 µs, deadline_miss=false
+[21.246s] PREEMPTION: Thermal task preempts lower priority
+[21.248s] TASK_EXECUTION: ThermalSensor | drift=346 µs, latency=590 µs, deadline_miss=false
+[21.251s] TASK_EXECUTION: RadiationSensor | drift=1628 µs, latency=558 µs, deadline_miss=false
+[21.296s] PREEMPTION: Thermal task preempts lower priority
+[21.296s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1357 µs > 1ms threshold
+[21.298s] TASK_EXECUTION: ThermalSensor | drift=271 µs, latency=548 µs, deadline_miss=false
+[21.346s] PREEMPTION: Thermal task preempts lower priority
+[21.348s] TASK_EXECUTION: ThermalSensor | drift=266 µs, latency=330 µs, deadline_miss=false
+[21.351s] TASK_EXECUTION: RadiationSensor | drift=129 µs, latency=602 µs, deadline_miss=false
+[21.356s] TASK_EXECUTION: PayloadSensor | drift=1985 µs, latency=674 µs, deadline_miss=false
+[21.397s] PREEMPTION: Thermal task preempts lower priority
+[21.397s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1664 µs > 1ms threshold
+[21.398s] TASK_EXECUTION: ThermalSensor | drift=321 µs, latency=568 µs, deadline_miss=false
+[21.449s] TASK_EXECUTION: ThermalSensor | drift=509 µs, latency=568 µs, deadline_miss=false
+[21.452s] TASK_EXECUTION: RadiationSensor | drift=992 µs, latency=568 µs, deadline_miss=false
+[21.498s] PREEMPTION: Thermal task preempts lower priority
+[21.500s] TASK_EXECUTION: ThermalSensor | drift=528 µs, latency=487 µs, deadline_miss=false
+[21.548s] PREEMPTION: Thermal task preempts lower priority
+[21.550s] TASK_EXECUTION: ThermalSensor | drift=584 µs, latency=579 µs, deadline_miss=false
+[21.553s] TASK_EXECUTION: RadiationSensor | drift=544 µs, latency=578 µs, deadline_miss=false
+[21.556s] TASK_EXECUTION: PayloadSensor | drift=1298 µs, latency=570 µs, deadline_miss=false
+[21.598s] PREEMPTION: Thermal task preempts lower priority
+[21.598s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1190 µs > 1ms threshold
+[21.600s] TASK_EXECUTION: ThermalSensor | drift=108 µs, latency=554 µs, deadline_miss=false
+[21.649s] PREEMPTION: Thermal task preempts lower priority
+[21.651s] TASK_EXECUTION: ThermalSensor | drift=546 µs, latency=571 µs, deadline_miss=false
+[21.654s] TASK_EXECUTION: RadiationSensor | drift=996 µs, latency=559 µs, deadline_miss=false
+[21.699s] PREEMPTION: Thermal task preempts lower priority
+[21.701s] TASK_EXECUTION: ThermalSensor | drift=297 µs, latency=591 µs, deadline_miss=false
+[21.751s] TASK_EXECUTION: ThermalSensor | drift=21 µs, latency=598 µs, deadline_miss=false
+[21.754s] TASK_EXECUTION: RadiationSensor | drift=264 µs, latency=584 µs, deadline_miss=false
+[21.758s] TASK_EXECUTION: PayloadSensor | drift=1437 µs, latency=757 µs, deadline_miss=false
+[21.799s] PREEMPTION: Thermal task preempts lower priority
+[21.799s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1200 µs > 1ms threshold
+[21.801s] TASK_EXECUTION: ThermalSensor | drift=237 µs, latency=629 µs, deadline_miss=false
+[21.849s] PREEMPTION: Thermal task preempts lower priority
+[21.851s] TASK_EXECUTION: ThermalSensor | drift=355 µs, latency=532 µs, deadline_miss=false
+[21.854s] TASK_EXECUTION: RadiationSensor | drift=6 µs, latency=525 µs, deadline_miss=false
+[21.900s] PREEMPTION: Thermal task preempts lower priority
+[21.902s] TASK_EXECUTION: ThermalSensor | drift=282 µs, latency=553 µs, deadline_miss=false
+[21.950s] PREEMPTION: Thermal task preempts lower priority
+[21.952s] TASK_EXECUTION: ThermalSensor | drift=477 µs, latency=558 µs, deadline_miss=false
+[21.955s] TASK_EXECUTION: RadiationSensor | drift=682 µs, latency=588 µs, deadline_miss=false
+[21.958s] TASK_EXECUTION: PayloadSensor | drift=607 µs, latency=722 µs, deadline_miss=false
+[22.000s] PREEMPTION: Thermal task preempts lower priority
+[22.003s] TASK_EXECUTION: ThermalSensor | drift=311 µs, latency=772 µs, deadline_miss=false
+[22.053s] TASK_EXECUTION: ThermalSensor | drift=11 µs, latency=682 µs, deadline_miss=false
+[22.055s] TASK_EXECUTION: RadiationSensor | drift=794 µs, latency=567 µs, deadline_miss=false
+[22.100s] PREEMPTION: Thermal task preempts lower priority
+[22.103s] TASK_EXECUTION: ThermalSensor | drift=210 µs, latency=516 µs, deadline_miss=false
+[22.150s] PREEMPTION: Thermal task preempts lower priority
+[22.152s] TASK_EXECUTION: ThermalSensor | drift=116 µs, latency=507 µs, deadline_miss=false
+[22.156s] TASK_EXECUTION: RadiationSensor | drift=293 µs, latency=546 µs, deadline_miss=false
+[22.160s] TASK_EXECUTION: PayloadSensor | drift=916 µs, latency=665 µs, deadline_miss=false
+[22.201s] PREEMPTION: Thermal task preempts lower priority
+[22.203s] TASK_EXECUTION: ThermalSensor | drift=330 µs, latency=566 µs, deadline_miss=false
+[22.251s] PREEMPTION: Thermal task preempts lower priority
+[22.253s] TASK_EXECUTION: ThermalSensor | drift=458 µs, latency=557 µs, deadline_miss=false
+[22.256s] TASK_EXECUTION: RadiationSensor | drift=384 µs, latency=569 µs, deadline_miss=false
+[22.302s] PREEMPTION: Thermal task preempts lower priority
+[22.304s] TASK_EXECUTION: ThermalSensor | drift=465 µs, latency=550 µs, deadline_miss=false
+[22.354s] TASK_EXECUTION: ThermalSensor | drift=7 µs, latency=553 µs, deadline_miss=false
+[22.357s] TASK_EXECUTION: RadiationSensor | drift=362 µs, latency=602 µs, deadline_miss=false
+[22.360s] TASK_EXECUTION: PayloadSensor | drift=959 µs, latency=582 µs, deadline_miss=false
+[22.404s] PREEMPTION: Thermal task preempts lower priority
+[22.404s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1345 µs > 1ms threshold
+[22.407s] TASK_EXECUTION: ThermalSensor | drift=2304 µs, latency=567 µs, deadline_miss=false
+[22.454s] PREEMPTION: Thermal task preempts lower priority
+[22.454s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2246 µs > 1ms threshold
+[22.456s] TASK_EXECUTION: ThermalSensor | drift=58 µs, latency=620 µs, deadline_miss=false
+[22.462s] TASK_EXECUTION: RadiationSensor | drift=2695 µs, latency=1765 µs, deadline_miss=false
+[22.504s] PREEMPTION: Thermal task preempts lower priority
+[22.504s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2521 µs > 1ms threshold
+[22.506s] TASK_EXECUTION: ThermalSensor | drift=174 µs, latency=567 µs, deadline_miss=false
+[22.554s] PREEMPTION: Thermal task preempts lower priority
+[22.556s] TASK_EXECUTION: ThermalSensor | drift=398 µs, latency=550 µs, deadline_miss=false
+[22.559s] TASK_EXECUTION: RadiationSensor | drift=32 µs, latency=280 µs, deadline_miss=false
+[22.563s] TASK_EXECUTION: PayloadSensor | drift=2738 µs, latency=570 µs, deadline_miss=false
+[22.604s] PREEMPTION: Thermal task preempts lower priority
+[22.604s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2468 µs > 1ms threshold
+[22.607s] TASK_EXECUTION: ThermalSensor | drift=270 µs, latency=584 µs, deadline_miss=false
+[22.657s] TASK_EXECUTION: ThermalSensor | drift=394 µs, latency=624 µs, deadline_miss=false
+[22.659s] TASK_EXECUTION: RadiationSensor | drift=201 µs, latency=279 µs, deadline_miss=false
+[22.705s] PREEMPTION: Thermal task preempts lower priority
+[22.707s] TASK_EXECUTION: ThermalSensor | drift=200 µs, latency=562 µs, deadline_miss=false
+[22.755s] PREEMPTION: Thermal task preempts lower priority
+[22.758s] TASK_EXECUTION: ThermalSensor | drift=332 µs, latency=586 µs, deadline_miss=false
+[22.761s] TASK_EXECUTION: RadiationSensor | drift=1138 µs, latency=546 µs, deadline_miss=false
+[22.764s] TASK_EXECUTION: PayloadSensor | drift=1289 µs, latency=619 µs, deadline_miss=false
+[22.806s] PREEMPTION: Thermal task preempts lower priority
+[22.808s] TASK_EXECUTION: ThermalSensor | drift=767 µs, latency=564 µs, deadline_miss=false
+[22.856s] PREEMPTION: Thermal task preempts lower priority
+[22.859s] TASK_EXECUTION: ThermalSensor | drift=580 µs, latency=663 µs, deadline_miss=false
+[22.861s] TASK_EXECUTION: RadiationSensor | drift=994 µs, latency=573 µs, deadline_miss=false
+[22.906s] PREEMPTION: Thermal task preempts lower priority
+[22.909s] TASK_EXECUTION: ThermalSensor | drift=247 µs, latency=572 µs, deadline_miss=false
+[22.959s] TASK_EXECUTION: ThermalSensor | drift=171 µs, latency=600 µs, deadline_miss=false
+[22.961s] TASK_EXECUTION: RadiationSensor | drift=180 µs, latency=590 µs, deadline_miss=false
+[22.965s] TASK_EXECUTION: PayloadSensor | drift=821 µs, latency=595 µs, deadline_miss=false
+[23.007s] PREEMPTION: Thermal task preempts lower priority
+[23.009s] TASK_EXECUTION: ThermalSensor | drift=497 µs, latency=565 µs, deadline_miss=false
+[23.057s] PREEMPTION: Thermal task preempts lower priority
+[23.060s] TASK_EXECUTION: ThermalSensor | drift=401 µs, latency=563 µs, deadline_miss=false
+[23.062s] TASK_EXECUTION: RadiationSensor | drift=466 µs, latency=585 µs, deadline_miss=false
+[23.108s] PREEMPTION: Thermal task preempts lower priority
+[23.110s] TASK_EXECUTION: ThermalSensor | drift=454 µs, latency=478 µs, deadline_miss=false
+[23.158s] PREEMPTION: Thermal task preempts lower priority
+[23.160s] TASK_EXECUTION: ThermalSensor | drift=115 µs, latency=529 µs, deadline_miss=false
+[23.163s] TASK_EXECUTION: RadiationSensor | drift=537 µs, latency=528 µs, deadline_miss=false
+[23.166s] TASK_EXECUTION: PayloadSensor | drift=1101 µs, latency=555 µs, deadline_miss=false
+[23.208s] PREEMPTION: Thermal task preempts lower priority
+[23.210s] TASK_EXECUTION: ThermalSensor | drift=221 µs, latency=561 µs, deadline_miss=false
+[23.261s] TASK_EXECUTION: ThermalSensor | drift=379 µs, latency=586 µs, deadline_miss=false
+[23.264s] TASK_EXECUTION: RadiationSensor | drift=845 µs, latency=577 µs, deadline_miss=false
+[23.308s] PREEMPTION: Thermal task preempts lower priority
+[23.311s] TASK_EXECUTION: ThermalSensor | drift=158 µs, latency=563 µs, deadline_miss=false
+[23.359s] PREEMPTION: Thermal task preempts lower priority
+[23.361s] TASK_EXECUTION: ThermalSensor | drift=226 µs, latency=593 µs, deadline_miss=false
+[23.364s] TASK_EXECUTION: RadiationSensor | drift=47 µs, latency=590 µs, deadline_miss=false
+[23.368s] TASK_EXECUTION: PayloadSensor | drift=1083 µs, latency=914 µs, deadline_miss=false
+[23.409s] PREEMPTION: Thermal task preempts lower priority
+[23.411s] TASK_EXECUTION: ThermalSensor | drift=120 µs, latency=590 µs, deadline_miss=false
+[23.459s] PREEMPTION: Thermal task preempts lower priority
+[23.461s] TASK_EXECUTION: ThermalSensor | drift=569 µs, latency=556 µs, deadline_miss=false
+[23.464s] TASK_EXECUTION: RadiationSensor | drift=423 µs, latency=547 µs, deadline_miss=false
+[23.510s] PREEMPTION: Thermal task preempts lower priority
+[23.512s] TASK_EXECUTION: ThermalSensor | drift=573 µs, latency=594 µs, deadline_miss=false
+[23.562s] TASK_EXECUTION: ThermalSensor | drift=88 µs, latency=564 µs, deadline_miss=false
+[23.564s] TASK_EXECUTION: RadiationSensor | drift=310 µs, latency=563 µs, deadline_miss=false
+[23.568s] TASK_EXECUTION: PayloadSensor | drift=634 µs, latency=575 µs, deadline_miss=false
+[23.610s] PREEMPTION: Thermal task preempts lower priority
+[23.612s] TASK_EXECUTION: ThermalSensor | drift=330 µs, latency=562 µs, deadline_miss=false
+[23.660s] PREEMPTION: Thermal task preempts lower priority
+[23.663s] TASK_EXECUTION: ThermalSensor | drift=325 µs, latency=584 µs, deadline_miss=false
+[23.665s] TASK_EXECUTION: RadiationSensor | drift=1131 µs, latency=553 µs, deadline_miss=false
+[23.711s] PREEMPTION: Thermal task preempts lower priority
+[23.713s] TASK_EXECUTION: ThermalSensor | drift=183 µs, latency=1050 µs, deadline_miss=false
+[23.761s] PREEMPTION: Thermal task preempts lower priority
+[23.762s] TASK_EXECUTION: ThermalSensor | drift=217 µs, latency=558 µs, deadline_miss=false
+[23.766s] TASK_EXECUTION: RadiationSensor | drift=278 µs, latency=571 µs, deadline_miss=false
+[23.770s] TASK_EXECUTION: PayloadSensor | drift=1394 µs, latency=1873 µs, deadline_miss=false
+[23.811s] PREEMPTION: Thermal task preempts lower priority
+[23.811s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1339 µs > 1ms threshold
+[23.812s] TASK_EXECUTION: ThermalSensor | drift=55 µs, latency=555 µs, deadline_miss=false
+[23.866s] TASK_EXECUTION: ThermalSensor | drift=470 µs, latency=569 µs, deadline_miss=false
+[23.868s] TASK_EXECUTION: RadiationSensor | drift=2880 µs, latency=534 µs, deadline_miss=false
+[23.911s] PREEMPTION: Thermal task preempts lower priority
+[23.911s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2534 µs > 1ms threshold
+[23.913s] TASK_EXECUTION: ThermalSensor | drift=346 µs, latency=580 µs, deadline_miss=false
+[23.962s] PREEMPTION: Thermal task preempts lower priority
+[23.964s] TASK_EXECUTION: ThermalSensor | drift=385 µs, latency=562 µs, deadline_miss=false
+[23.970s] TASK_EXECUTION: RadiationSensor | drift=283 µs, latency=1576 µs, deadline_miss=false
+[23.975s] TASK_EXECUTION: PayloadSensor | drift=6005 µs, latency=557 µs, deadline_miss=false
+[24.012s] PREEMPTION: Thermal task preempts lower priority
+[24.012s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 5537 µs > 1ms threshold
+[24.014s] TASK_EXECUTION: ThermalSensor | drift=468 µs, latency=562 µs, deadline_miss=false
+[24.063s] PREEMPTION: Thermal task preempts lower priority
+[24.065s] TASK_EXECUTION: ThermalSensor | drift=626 µs, latency=557 µs, deadline_miss=false
+[24.069s] TASK_EXECUTION: RadiationSensor | drift=204 µs, latency=562 µs, deadline_miss=false
+[24.113s] PREEMPTION: Thermal task preempts lower priority
+[24.115s] TASK_EXECUTION: ThermalSensor | drift=454 µs, latency=522 µs, deadline_miss=false
+[24.166s] TASK_EXECUTION: ThermalSensor | drift=180 µs, latency=544 µs, deadline_miss=false
+[24.170s] TASK_EXECUTION: RadiationSensor | drift=548 µs, latency=559 µs, deadline_miss=false
+[24.176s] TASK_EXECUTION: PayloadSensor | drift=267 µs, latency=579 µs, deadline_miss=false
+[24.214s] PREEMPTION: Thermal task preempts lower priority
+[24.216s] TASK_EXECUTION: ThermalSensor | drift=471 µs, latency=589 µs, deadline_miss=false
+[24.265s] PREEMPTION: Thermal task preempts lower priority
+[24.268s] TASK_EXECUTION: ThermalSensor | drift=869 µs, latency=963 µs, deadline_miss=false
+[24.270s] TASK_EXECUTION: RadiationSensor | drift=717 µs, latency=531 µs, deadline_miss=false
+[24.315s] PREEMPTION: Thermal task preempts lower priority
+[24.317s] TASK_EXECUTION: ThermalSensor | drift=169 µs, latency=549 µs, deadline_miss=false
+[24.365s] PREEMPTION: Thermal task preempts lower priority
+[24.367s] TASK_EXECUTION: ThermalSensor | drift=769 µs, latency=527 µs, deadline_miss=false
+[24.371s] TASK_EXECUTION: RadiationSensor | drift=370 µs, latency=553 µs, deadline_miss=false
+[24.376s] TASK_EXECUTION: PayloadSensor | drift=494 µs, latency=593 µs, deadline_miss=false
+[24.415s] PREEMPTION: Thermal task preempts lower priority
+[24.417s] TASK_EXECUTION: ThermalSensor | drift=398 µs, latency=551 µs, deadline_miss=false
+[24.468s] TASK_EXECUTION: ThermalSensor | drift=182 µs, latency=814 µs, deadline_miss=false
+[24.471s] TASK_EXECUTION: RadiationSensor | drift=448 µs, latency=574 µs, deadline_miss=false
+[24.516s] PREEMPTION: Thermal task preempts lower priority
+[24.517s] TASK_EXECUTION: ThermalSensor | drift=174 µs, latency=544 µs, deadline_miss=false
+[24.566s] PREEMPTION: Thermal task preempts lower priority
+[24.568s] TASK_EXECUTION: ThermalSensor | drift=490 µs, latency=560 µs, deadline_miss=false
+[24.572s] TASK_EXECUTION: RadiationSensor | drift=533 µs, latency=972 µs, deadline_miss=false
+[24.576s] TASK_EXECUTION: PayloadSensor | drift=47 µs, latency=570 µs, deadline_miss=false
+[24.617s] PREEMPTION: Thermal task preempts lower priority
+[24.619s] TASK_EXECUTION: ThermalSensor | drift=505 µs, latency=543 µs, deadline_miss=false
+[24.617s] DEGRADED_MODE: ENABLED
+[24.667s] PREEMPTION: Thermal task preempts lower priority
+[24.669s] TASK_EXECUTION: ThermalSensor | drift=655 µs, latency=598 µs, deadline_miss=false
+[24.667s] DEGRADED_MODE: ENABLED
+[24.672s] TASK_EXECUTION: RadiationSensor | drift=497 µs, latency=591 µs, deadline_miss=false
+[24.671s] DEGRADED_MODE: ENABLED
+[24.718s] PREEMPTION: Thermal task preempts lower priority
+[24.720s] TASK_EXECUTION: ThermalSensor | drift=429 µs, latency=532 µs, deadline_miss=false
+[24.718s] DEGRADED_MODE: ENABLED
+[24.770s] TASK_EXECUTION: ThermalSensor | drift=149 µs, latency=574 µs, deadline_miss=false
+[24.768s] DEGRADED_MODE: ENABLED
+[24.773s] TASK_EXECUTION: RadiationSensor | drift=529 µs, latency=569 µs, deadline_miss=false
+[24.771s] DEGRADED_MODE: ENABLED
+[24.776s] TASK_EXECUTION: PayloadSensor | drift=262 µs, latency=593 µs, deadline_miss=false
+[24.774s] DEGRADED_MODE: ENABLED
+[24.818s] PREEMPTION: Thermal task preempts lower priority
+[24.820s] TASK_EXECUTION: ThermalSensor | drift=64 µs, latency=577 µs, deadline_miss=false
+[24.818s] DEGRADED_MODE: ENABLED
+[24.868s] PREEMPTION: Thermal task preempts lower priority
+[24.870s] TASK_EXECUTION: ThermalSensor | drift=510 µs, latency=571 µs, deadline_miss=false
+[24.868s] DEGRADED_MODE: ENABLED
+[24.873s] TASK_EXECUTION: RadiationSensor | drift=436 µs, latency=627 µs, deadline_miss=false
+[24.871s] DEGRADED_MODE: ENABLED
+[24.919s] PREEMPTION: Thermal task preempts lower priority
+[24.921s] TASK_EXECUTION: ThermalSensor | drift=612 µs, latency=581 µs, deadline_miss=false
+[24.919s] DEGRADED_MODE: ENABLED
+[24.969s] PREEMPTION: Thermal task preempts lower priority
+[24.971s] TASK_EXECUTION: ThermalSensor | drift=363 µs, latency=559 µs, deadline_miss=false
+[24.969s] DEGRADED_MODE: ENABLED
+[24.973s] TASK_EXECUTION: RadiationSensor | drift=397 µs, latency=562 µs, deadline_miss=false
+[24.972s] DEGRADED_MODE: ENABLED
+[24.978s] TASK_EXECUTION: PayloadSensor | drift=856 µs, latency=813 µs, deadline_miss=false
+[24.975s] DEGRADED_MODE: ENABLED
+[25.001s] DOWNLINK: VISIBILITY_WINDOW_OPENED
+[25.001s] DOWNLINK: PACKET_PREPARED: 174 samples, 1740 bytes
+[25.001s] DOWNLINK: PACKET_TRANSMITTED: latency=0 µs
+[25.019s] PREEMPTION: Thermal task preempts lower priority
+[25.022s] TASK_EXECUTION: ThermalSensor | drift=524 µs, latency=561 µs, deadline_miss=false
+[25.072s] TASK_EXECUTION: ThermalSensor | drift=464 µs, latency=552 µs, deadline_miss=false
+[25.075s] TASK_EXECUTION: RadiationSensor | drift=1199 µs, latency=568 µs, deadline_miss=false
+[25.120s] PREEMPTION: Thermal task preempts lower priority
+[25.122s] TASK_EXECUTION: ThermalSensor | drift=300 µs, latency=555 µs, deadline_miss=false
+[25.170s] PREEMPTION: Thermal task preempts lower priority
+[25.172s] TASK_EXECUTION: ThermalSensor | drift=64 µs, latency=600 µs, deadline_miss=false
+[25.175s] TASK_EXECUTION: RadiationSensor | drift=501 µs, latency=567 µs, deadline_miss=false
+[25.179s] TASK_EXECUTION: PayloadSensor | drift=1656 µs, latency=709 µs, deadline_miss=false
+[25.221s] PREEMPTION: Thermal task preempts lower priority
+[25.221s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1131 µs > 1ms threshold
+[25.222s] TASK_EXECUTION: ThermalSensor | drift=525 µs, latency=553 µs, deadline_miss=false
+[25.271s] PREEMPTION: Thermal task preempts lower priority
+[25.273s] TASK_EXECUTION: ThermalSensor | drift=336 µs, latency=604 µs, deadline_miss=false
+[25.276s] TASK_EXECUTION: RadiationSensor | drift=535 µs, latency=575 µs, deadline_miss=false
+[25.321s] PREEMPTION: Thermal task preempts lower priority
+[25.323s] TASK_EXECUTION: ThermalSensor | drift=140 µs, latency=541 µs, deadline_miss=false
+[25.374s] TASK_EXECUTION: ThermalSensor | drift=334 µs, latency=567 µs, deadline_miss=false
+[25.376s] TASK_EXECUTION: RadiationSensor | drift=630 µs, latency=583 µs, deadline_miss=false
+[25.380s] TASK_EXECUTION: PayloadSensor | drift=1215 µs, latency=595 µs, deadline_miss=false
+[25.422s] PREEMPTION: Thermal task preempts lower priority
+[25.424s] TASK_EXECUTION: ThermalSensor | drift=359 µs, latency=579 µs, deadline_miss=false
+[25.472s] PREEMPTION: Thermal task preempts lower priority
+[25.474s] TASK_EXECUTION: ThermalSensor | drift=341 µs, latency=561 µs, deadline_miss=false
+[25.477s] TASK_EXECUTION: RadiationSensor | drift=843 µs, latency=504 µs, deadline_miss=false
+[25.522s] PREEMPTION: Thermal task preempts lower priority
+[25.524s] TASK_EXECUTION: ThermalSensor | drift=71 µs, latency=1116 µs, deadline_miss=false
+[25.572s] PREEMPTION: Thermal task preempts lower priority
+[25.575s] TASK_EXECUTION: ThermalSensor | drift=573 µs, latency=559 µs, deadline_miss=false
+[25.577s] TASK_EXECUTION: RadiationSensor | drift=129 µs, latency=531 µs, deadline_miss=false
+[25.581s] TASK_EXECUTION: PayloadSensor | drift=824 µs, latency=559 µs, deadline_miss=false
+[25.623s] PREEMPTION: Thermal task preempts lower priority
+[25.625s] TASK_EXECUTION: ThermalSensor | drift=488 µs, latency=540 µs, deadline_miss=false
+[25.675s] TASK_EXECUTION: ThermalSensor | drift=222 µs, latency=604 µs, deadline_miss=false
+[25.678s] TASK_EXECUTION: RadiationSensor | drift=668 µs, latency=565 µs, deadline_miss=false
+[25.724s] PREEMPTION: Thermal task preempts lower priority
+[25.726s] TASK_EXECUTION: ThermalSensor | drift=515 µs, latency=569 µs, deadline_miss=false
+[25.774s] PREEMPTION: Thermal task preempts lower priority
+[25.776s] TASK_EXECUTION: ThermalSensor | drift=378 µs, latency=550 µs, deadline_miss=false
+[25.778s] TASK_EXECUTION: RadiationSensor | drift=274 µs, latency=644 µs, deadline_miss=false
+[25.782s] TASK_EXECUTION: PayloadSensor | drift=1263 µs, latency=556 µs, deadline_miss=false
+[25.824s] PREEMPTION: Thermal task preempts lower priority
+[25.824s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1042 µs > 1ms threshold
+[25.826s] TASK_EXECUTION: ThermalSensor | drift=221 µs, latency=609 µs, deadline_miss=false
+[25.874s] PREEMPTION: Thermal task preempts lower priority
+[25.877s] TASK_EXECUTION: ThermalSensor | drift=600 µs, latency=581 µs, deadline_miss=false
+[25.880s] TASK_EXECUTION: RadiationSensor | drift=1647 µs, latency=516 µs, deadline_miss=false
+[25.925s] PREEMPTION: Thermal task preempts lower priority
+[25.925s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1354 µs > 1ms threshold
+[25.926s] TASK_EXECUTION: ThermalSensor | drift=293 µs, latency=567 µs, deadline_miss=false
+[25.978s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2652 µs > 1ms threshold
+[25.980s] TASK_EXECUTION: ThermalSensor | drift=2945 µs, latency=546 µs, deadline_miss=false
+[25.982s] TASK_EXECUTION: RadiationSensor | drift=2506 µs, latency=232 µs, deadline_miss=false
+[25.986s] TASK_EXECUTION: PayloadSensor | drift=3733 µs, latency=546 µs, deadline_miss=false
+[26.028s] PREEMPTION: Thermal task preempts lower priority
+[26.028s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 3236 µs > 1ms threshold
+[26.030s] TASK_EXECUTION: ThermalSensor | drift=497 µs, latency=594 µs, deadline_miss=false
+[26.078s] PREEMPTION: Thermal task preempts lower priority
+[26.080s] TASK_EXECUTION: ThermalSensor | drift=405 µs, latency=564 µs, deadline_miss=false
+[26.087s] TASK_EXECUTION: RadiationSensor | drift=535 µs, latency=1361 µs, deadline_miss=false
+[26.129s] PREEMPTION: Thermal task preempts lower priority
+[26.131s] TASK_EXECUTION: ThermalSensor | drift=353 µs, latency=550 µs, deadline_miss=false
+[26.179s] PREEMPTION: Thermal task preempts lower priority
+[26.182s] TASK_EXECUTION: ThermalSensor | drift=265 µs, latency=629 µs, deadline_miss=false
+[26.184s] TASK_EXECUTION: RadiationSensor | drift=1143 µs, latency=407 µs, deadline_miss=false
+[26.187s] TASK_EXECUTION: PayloadSensor | drift=1755 µs, latency=540 µs, deadline_miss=false
+[26.229s] PREEMPTION: Thermal task preempts lower priority
+[26.229s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1660 µs > 1ms threshold
+[26.231s] TASK_EXECUTION: ThermalSensor | drift=95 µs, latency=586 µs, deadline_miss=false
+[26.281s] TASK_EXECUTION: ThermalSensor | drift=179 µs, latency=618 µs, deadline_miss=false
+[26.289s] TASK_EXECUTION: RadiationSensor | drift=732 µs, latency=3924 µs, deadline_miss=false
+[26.329s] PREEMPTION: Thermal task preempts lower priority
+[26.334s] TASK_EXECUTION: ThermalSensor | drift=459 µs, latency=2690 µs, deadline_miss=false
+[26.380s] PREEMPTION: Thermal task preempts lower priority
+[26.383s] TASK_EXECUTION: ThermalSensor | drift=329 µs, latency=1478 µs, deadline_miss=false
+[26.386s] TASK_EXECUTION: RadiationSensor | drift=1452 µs, latency=198 µs, deadline_miss=false
+[26.390s] TASK_EXECUTION: PayloadSensor | drift=2435 µs, latency=558 µs, deadline_miss=false
+[26.430s] PREEMPTION: Thermal task preempts lower priority
+[26.430s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2030 µs > 1ms threshold
+[26.432s] TASK_EXECUTION: ThermalSensor | drift=405 µs, latency=593 µs, deadline_miss=false
+[26.480s] PREEMPTION: Thermal task preempts lower priority
+[26.483s] TASK_EXECUTION: ThermalSensor | drift=452 µs, latency=587 µs, deadline_miss=false
+[26.486s] TASK_EXECUTION: RadiationSensor | drift=521 µs, latency=560 µs, deadline_miss=false
+[26.531s] PREEMPTION: Thermal task preempts lower priority
+[26.533s] TASK_EXECUTION: ThermalSensor | drift=541 µs, latency=558 µs, deadline_miss=false
+[26.584s] TASK_EXECUTION: ThermalSensor | drift=241 µs, latency=941 µs, deadline_miss=false
+[26.587s] TASK_EXECUTION: RadiationSensor | drift=6 µs, latency=534 µs, deadline_miss=false
+[26.590s] TASK_EXECUTION: PayloadSensor | drift=114 µs, latency=563 µs, deadline_miss=false
+[26.631s] PREEMPTION: Thermal task preempts lower priority
+[26.633s] TASK_EXECUTION: ThermalSensor | drift=426 µs, latency=313 µs, deadline_miss=false
+[26.682s] PREEMPTION: Thermal task preempts lower priority
+[26.684s] TASK_EXECUTION: ThermalSensor | drift=394 µs, latency=566 µs, deadline_miss=false
+[26.687s] TASK_EXECUTION: RadiationSensor | drift=182 µs, latency=616 µs, deadline_miss=false
+[26.732s] PREEMPTION: Thermal task preempts lower priority
+[26.735s] TASK_EXECUTION: ThermalSensor | drift=490 µs, latency=1820 µs, deadline_miss=false
+[26.782s] PREEMPTION: Thermal task preempts lower priority
+[26.785s] TASK_EXECUTION: ThermalSensor | drift=300 µs, latency=952 µs, deadline_miss=false
+[26.788s] TASK_EXECUTION: RadiationSensor | drift=790 µs, latency=548 µs, deadline_miss=false
+[26.791s] TASK_EXECUTION: PayloadSensor | drift=1147 µs, latency=563 µs, deadline_miss=false
+[26.833s] PREEMPTION: Thermal task preempts lower priority
+[26.836s] TASK_EXECUTION: ThermalSensor | drift=701 µs, latency=854 µs, deadline_miss=false
+[26.885s] TASK_EXECUTION: ThermalSensor | drift=25 µs, latency=582 µs, deadline_miss=false
+[26.888s] TASK_EXECUTION: RadiationSensor | drift=254 µs, latency=526 µs, deadline_miss=false
+[26.934s] PREEMPTION: Thermal task preempts lower priority
+[26.935s] TASK_EXECUTION: ThermalSensor | drift=663 µs, latency=548 µs, deadline_miss=false
+[26.984s] PREEMPTION: Thermal task preempts lower priority
+[26.986s] TASK_EXECUTION: ThermalSensor | drift=536 µs, latency=538 µs, deadline_miss=false
+[26.989s] TASK_EXECUTION: RadiationSensor | drift=1031 µs, latency=573 µs, deadline_miss=false
+[26.993s] TASK_EXECUTION: PayloadSensor | drift=1364 µs, latency=569 µs, deadline_miss=false
+[27.034s] PREEMPTION: Thermal task preempts lower priority
+[27.034s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1008 µs > 1ms threshold
+[27.037s] TASK_EXECUTION: ThermalSensor | drift=356 µs, latency=517 µs, deadline_miss=false
+[27.085s] PREEMPTION: Thermal task preempts lower priority
+[27.087s] TASK_EXECUTION: ThermalSensor | drift=530 µs, latency=516 µs, deadline_miss=false
+[27.090s] TASK_EXECUTION: RadiationSensor | drift=592 µs, latency=617 µs, deadline_miss=false
+[27.135s] PREEMPTION: Thermal task preempts lower priority
+[27.137s] TASK_EXECUTION: ThermalSensor | drift=630 µs, latency=569 µs, deadline_miss=false
+[27.188s] TASK_EXECUTION: ThermalSensor | drift=285 µs, latency=551 µs, deadline_miss=false
+[27.190s] TASK_EXECUTION: RadiationSensor | drift=905 µs, latency=549 µs, deadline_miss=false
+[27.194s] TASK_EXECUTION: PayloadSensor | drift=1445 µs, latency=551 µs, deadline_miss=false
+[27.236s] PREEMPTION: Thermal task preempts lower priority
+[27.238s] TASK_EXECUTION: ThermalSensor | drift=512 µs, latency=550 µs, deadline_miss=false
+[27.286s] PREEMPTION: Thermal task preempts lower priority
+[27.290s] TASK_EXECUTION: ThermalSensor | drift=176 µs, latency=2366 µs, deadline_miss=false
+[27.296s] TASK_EXECUTION: RadiationSensor | drift=3971 µs, latency=1268 µs, deadline_miss=false
+[27.337s] PREEMPTION: Thermal task preempts lower priority
+[27.337s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 3654 µs > 1ms threshold
+[27.339s] TASK_EXECUTION: ThermalSensor | drift=317 µs, latency=531 µs, deadline_miss=false
+[27.387s] PREEMPTION: Thermal task preempts lower priority
+[27.390s] TASK_EXECUTION: ThermalSensor | drift=576 µs, latency=499 µs, deadline_miss=false
+[27.394s] TASK_EXECUTION: PayloadSensor | drift=260 µs, latency=534 µs, deadline_miss=false
+[27.398s] TASK_EXECUTION: RadiationSensor | drift=2679 µs, latency=582 µs, deadline_miss=false
+[27.437s] PREEMPTION: Thermal task preempts lower priority
+[27.437s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2459 µs > 1ms threshold
+[27.439s] TASK_EXECUTION: ThermalSensor | drift=220 µs, latency=553 µs, deadline_miss=false
+[27.489s] TASK_EXECUTION: ThermalSensor | drift=123 µs, latency=829 µs, deadline_miss=false
+[27.497s] TASK_EXECUTION: RadiationSensor | drift=205 µs, latency=549 µs, deadline_miss=false
+[27.538s] PREEMPTION: Thermal task preempts lower priority
+[27.540s] TASK_EXECUTION: ThermalSensor | drift=387 µs, latency=588 µs, deadline_miss=false
+[27.588s] PREEMPTION: Thermal task preempts lower priority
+[27.590s] TASK_EXECUTION: ThermalSensor | drift=492 µs, latency=585 µs, deadline_miss=false
+[27.595s] TASK_EXECUTION: PayloadSensor | drift=249 µs, latency=568 µs, deadline_miss=false
+[27.598s] TASK_EXECUTION: RadiationSensor | drift=57 µs, latency=372 µs, deadline_miss=false
+[27.639s] PREEMPTION: Thermal task preempts lower priority
+[27.641s] TASK_EXECUTION: ThermalSensor | drift=560 µs, latency=588 µs, deadline_miss=false
+[27.689s] PREEMPTION: Thermal task preempts lower priority
+[27.691s] TASK_EXECUTION: ThermalSensor | drift=507 µs, latency=517 µs, deadline_miss=false
+[27.698s] TASK_EXECUTION: RadiationSensor | drift=296 µs, latency=644 µs, deadline_miss=false
+[27.739s] PREEMPTION: Thermal task preempts lower priority
+[27.741s] TASK_EXECUTION: ThermalSensor | drift=215 µs, latency=548 µs, deadline_miss=false
+[27.792s] TASK_EXECUTION: ThermalSensor | drift=892 µs, latency=544 µs, deadline_miss=false
+[27.796s] TASK_EXECUTION: PayloadSensor | drift=1224 µs, latency=536 µs, deadline_miss=false
+[27.798s] TASK_EXECUTION: RadiationSensor | drift=868 µs, latency=531 µs, deadline_miss=false
+[27.841s] PREEMPTION: Thermal task preempts lower priority
+[27.843s] TASK_EXECUTION: ThermalSensor | drift=322 µs, latency=581 µs, deadline_miss=false
+[27.891s] PREEMPTION: Thermal task preempts lower priority
+[27.893s] TASK_EXECUTION: ThermalSensor | drift=568 µs, latency=553 µs, deadline_miss=false
+[27.899s] TASK_EXECUTION: RadiationSensor | drift=483 µs, latency=570 µs, deadline_miss=false
+[27.941s] PREEMPTION: Thermal task preempts lower priority
+[27.947s] TASK_EXECUTION: ThermalSensor | drift=483 µs, latency=570 µs, deadline_miss=false
+[27.993s] PREEMPTION: Thermal task preempts lower priority
+[27.995s] TASK_EXECUTION: ThermalSensor | drift=1470 µs, latency=535 µs, deadline_miss=false
+[27.999s] TASK_EXECUTION: PayloadSensor | drift=2733 µs, latency=570 µs, deadline_miss=false
+[28.001s] TASK_EXECUTION: RadiationSensor | drift=2304 µs, latency=548 µs, deadline_miss=false
+[28.043s] PREEMPTION: Thermal task preempts lower priority
+[28.043s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 1768 µs > 1ms threshold
+[28.046s] TASK_EXECUTION: ThermalSensor | drift=536 µs, latency=553 µs, deadline_miss=false
+[28.096s] TASK_EXECUTION: ThermalSensor | drift=524 µs, latency=545 µs, deadline_miss=false
+[28.102s] TASK_EXECUTION: RadiationSensor | drift=660 µs, latency=560 µs, deadline_miss=false
+[28.144s] PREEMPTION: Thermal task preempts lower priority
+[28.146s] TASK_EXECUTION: ThermalSensor | drift=326 µs, latency=543 µs, deadline_miss=false
+[28.194s] PREEMPTION: Thermal task preempts lower priority
+[28.198s] TASK_EXECUTION: ThermalSensor | drift=282 µs, latency=593 µs, deadline_miss=false
+[28.203s] TASK_EXECUTION: PayloadSensor | drift=3406 µs, latency=1329 µs, deadline_miss=false
+[28.207s] TASK_EXECUTION: RadiationSensor | drift=4136 µs, latency=557 µs, deadline_miss=false
+[28.244s] PREEMPTION: Thermal task preempts lower priority
+[28.244s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 3918 µs > 1ms threshold
+[28.247s] TASK_EXECUTION: ThermalSensor | drift=218 µs, latency=592 µs, deadline_miss=false
+[28.295s] PREEMPTION: Thermal task preempts lower priority
+[28.297s] TASK_EXECUTION: ThermalSensor | drift=283 µs, latency=537 µs, deadline_miss=false
+[28.306s] TASK_EXECUTION: RadiationSensor | drift=124 µs, latency=582 µs, deadline_miss=false
+[28.345s] PREEMPTION: Thermal task preempts lower priority
+[28.347s] TASK_EXECUTION: ThermalSensor | drift=94 µs, latency=594 µs, deadline_miss=false
+[28.397s] TASK_EXECUTION: ThermalSensor | drift=85 µs, latency=593 µs, deadline_miss=false
+[28.402s] TASK_EXECUTION: PayloadSensor | drift=448 µs, latency=552 µs, deadline_miss=false
+[28.407s] TASK_EXECUTION: RadiationSensor | drift=415 µs, latency=594 µs, deadline_miss=false
+[28.445s] PREEMPTION: Thermal task preempts lower priority
+[28.448s] TASK_EXECUTION: ThermalSensor | drift=265 µs, latency=794 µs, deadline_miss=false
+[28.495s] PREEMPTION: Thermal task preempts lower priority
+[28.497s] TASK_EXECUTION: ThermalSensor | drift=228 µs, latency=594 µs, deadline_miss=false
+[28.507s] TASK_EXECUTION: RadiationSensor | drift=92 µs, latency=557 µs, deadline_miss=false
+[28.546s] PREEMPTION: Thermal task preempts lower priority
+[28.548s] TASK_EXECUTION: ThermalSensor | drift=523 µs, latency=584 µs, deadline_miss=false
+[28.596s] PREEMPTION: Thermal task preempts lower priority
+[28.598s] TASK_EXECUTION: ThermalSensor | drift=364 µs, latency=581 µs, deadline_miss=false
+[28.605s] TASK_EXECUTION: PayloadSensor | drift=474 µs, latency=1648 µs, deadline_miss=false
+[28.607s] TASK_EXECUTION: RadiationSensor | drift=481 µs, latency=544 µs, deadline_miss=false
+[28.646s] PREEMPTION: Thermal task preempts lower priority
+[28.649s] TASK_EXECUTION: ThermalSensor | drift=345 µs, latency=456 µs, deadline_miss=false
+[28.699s] TASK_EXECUTION: ThermalSensor | drift=408 µs, latency=841 µs, deadline_miss=false
+[28.708s] TASK_EXECUTION: RadiationSensor | drift=364 µs, latency=545 µs, deadline_miss=false
+[28.747s] PREEMPTION: Thermal task preempts lower priority
+[28.749s] TASK_EXECUTION: ThermalSensor | drift=534 µs, latency=588 µs, deadline_miss=false
+[28.797s] PREEMPTION: Thermal task preempts lower priority
+[28.799s] TASK_EXECUTION: ThermalSensor | drift=134 µs, latency=581 µs, deadline_miss=false
+[28.803s] TASK_EXECUTION: PayloadSensor | drift=303 µs, latency=547 µs, deadline_miss=false
+[28.808s] TASK_EXECUTION: RadiationSensor | drift=506 µs, latency=546 µs, deadline_miss=false
+[28.848s] PREEMPTION: Thermal task preempts lower priority
+[28.850s] TASK_EXECUTION: ThermalSensor | drift=768 µs, latency=559 µs, deadline_miss=false
+[28.898s] PREEMPTION: Thermal task preempts lower priority
+[28.901s] TASK_EXECUTION: ThermalSensor | drift=576 µs, latency=548 µs, deadline_miss=false
+[28.908s] TASK_EXECUTION: RadiationSensor | drift=132 µs, latency=618 µs, deadline_miss=false
+[28.949s] PREEMPTION: Thermal task preempts lower priority
+[28.952s] TASK_EXECUTION: ThermalSensor | drift=374 µs, latency=1274 µs, deadline_miss=false
+[29.007s] TASK_EXECUTION: ThermalSensor | drift=174 µs, latency=916 µs, deadline_miss=false
+[29.009s] TASK_EXECUTION: RadiationSensor | drift=1106 µs, latency=526 µs, deadline_miss=false
+[29.014s] TASK_EXECUTION: PayloadSensor | drift=9993 µs, latency=808 µs, deadline_miss=false
+[29.049s] PREEMPTION: Thermal task preempts lower priority
+[29.049s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 9562 µs > 1ms threshold
+[29.051s] TASK_EXECUTION: ThermalSensor | drift=431 µs, latency=535 µs, deadline_miss=false
+[29.099s] PREEMPTION: Thermal task preempts lower priority
+[29.101s] TASK_EXECUTION: ThermalSensor | drift=58 µs, latency=544 µs, deadline_miss=false
+[29.109s] TASK_EXECUTION: RadiationSensor | drift=85 µs, latency=534 µs, deadline_miss=false
+[29.150s] PREEMPTION: Thermal task preempts lower priority
+[29.153s] TASK_EXECUTION: ThermalSensor | drift=281 µs, latency=534 µs, deadline_miss=false
+[29.200s] PREEMPTION: Thermal task preempts lower priority
+[29.201s] TASK_EXECUTION: ThermalSensor | drift=66 µs, latency=540 µs, deadline_miss=false
+[29.210s] TASK_EXECUTION: RadiationSensor | drift=176 µs, latency=545 µs, deadline_miss=false
+[29.214s] TASK_EXECUTION: PayloadSensor | drift=531 µs, latency=568 µs, deadline_miss=false
+[29.250s] PREEMPTION: Thermal task preempts lower priority
+[29.252s] TASK_EXECUTION: ThermalSensor | drift=331 µs, latency=504 µs, deadline_miss=false
+[29.304s] TASK_EXECUTION: ThermalSensor | drift=83 µs, latency=1191 µs, deadline_miss=false
+[29.310s] TASK_EXECUTION: RadiationSensor | drift=93 µs, latency=549 µs, deadline_miss=false
+[29.350s] PREEMPTION: Thermal task preempts lower priority
+[29.352s] TASK_EXECUTION: ThermalSensor | drift=198 µs, latency=557 µs, deadline_miss=false
+[29.400s] PREEMPTION: Thermal task preempts lower priority
+[29.402s] TASK_EXECUTION: ThermalSensor | drift=323 µs, latency=549 µs, deadline_miss=false
+[29.412s] TASK_EXECUTION: RadiationSensor | drift=518 µs, latency=1617 µs, deadline_miss=false
+[29.416s] TASK_EXECUTION: PayloadSensor | drift=2836 µs, latency=565 µs, deadline_miss=false
+[29.451s] PREEMPTION: Thermal task preempts lower priority
+[29.451s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 2503 µs > 1ms threshold
+[29.453s] TASK_EXECUTION: ThermalSensor | drift=333 µs, latency=571 µs, deadline_miss=false
+[29.501s] PREEMPTION: Thermal task preempts lower priority
+[29.503s] TASK_EXECUTION: ThermalSensor | drift=529 µs, latency=540 µs, deadline_miss=false
+[29.510s] TASK_EXECUTION: RadiationSensor | drift=149 µs, latency=543 µs, deadline_miss=false
+[29.552s] PREEMPTION: Thermal task preempts lower priority
+[29.554s] TASK_EXECUTION: ThermalSensor | drift=468 µs, latency=551 µs, deadline_miss=false
+[29.604s] TASK_EXECUTION: ThermalSensor | drift=296 µs, latency=596 µs, deadline_miss=false
+[29.611s] TASK_EXECUTION: RadiationSensor | drift=121 µs, latency=572 µs, deadline_miss=false
+[29.617s] TASK_EXECUTION: PayloadSensor | drift=384 µs, latency=550 µs, deadline_miss=false
+[29.614s] DEGRADED_MODE: ENABLED
+[29.652s] PREEMPTION: Thermal task preempts lower priority
+[29.655s] TASK_EXECUTION: ThermalSensor | drift=480 µs, latency=545 µs, deadline_miss=false
+[29.652s] DEGRADED_MODE: ENABLED
+[29.703s] PREEMPTION: Thermal task preempts lower priority
+[29.705s] TASK_EXECUTION: ThermalSensor | drift=1030 µs, latency=802 µs, deadline_miss=false
+[29.703s] DEGRADED_MODE: ENABLED
+[29.711s] TASK_EXECUTION: RadiationSensor | drift=60 µs, latency=555 µs, deadline_miss=false
+[29.709s] DEGRADED_MODE: ENABLED
+[29.753s] PREEMPTION: Thermal task preempts lower priority
+[29.756s] TASK_EXECUTION: ThermalSensor | drift=124 µs, latency=1525 µs, deadline_miss=false
+[29.753s] DEGRADED_MODE: ENABLED
+[29.807s] PREEMPTION: Thermal task preempts lower priority
+[29.807s] ⚠️  SAFETY_ALERT: THERMAL_JITTER_VIOLATION: 3098 µs > 1ms threshold
+[29.809s] TASK_EXECUTION: ThermalSensor | drift=3222 µs, latency=574 µs, deadline_miss=false
+[29.807s] DEGRADED_MODE: ENABLED
+[29.812s] TASK_EXECUTION: RadiationSensor | drift=1205 µs, latency=531 µs, deadline_miss=false
+[29.810s] DEGRADED_MODE: ENABLED
+[29.817s] TASK_EXECUTION: PayloadSensor | drift=490 µs, latency=544 µs, deadline_miss=false
+[29.815s] DEGRADED_MODE: ENABLED
+[29.857s] PREEMPTION: Thermal task preempts lower priority
+[29.858s] TASK_EXECUTION: ThermalSensor | drift=133 µs, latency=544 µs, deadline_miss=false
+[29.857s] DEGRADED_MODE: ENABLED
+[29.909s] TASK_EXECUTION: ThermalSensor | drift=26 µs, latency=556 µs, deadline_miss=false
+[29.907s] DEGRADED_MODE: ENABLED
+[29.916s] TASK_EXECUTION: RadiationSensor | drift=1122 µs, latency=2399 µs, deadline_miss=false
+[29.911s] DEGRADED_MODE: ENABLED
+[29.957s] PREEMPTION: Thermal task preempts lower priority
+[29.959s] TASK_EXECUTION: ThermalSensor | drift=580 µs, latency=534 µs, deadline_miss=false
+[29.957s] DEGRADED_MODE: ENABLED
+
+SATELLITE ENGINE SHUTDOWN
